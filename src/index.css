@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --paper: #F9F7F2;
+    --surface: #FFFFFF;
+    --ink: #13293D;
+    --muted: #556575;
+    --border: #E6E0D4;
+    --crimson: #B23A48;
+    --amber: #B8781A;
+    --teal: #1C7268;
+    --cobalt: #2D5B88;
+    --violet: #6B4E8E;
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--paper);
+    color: var(--ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .font-serif-clinical {
+    font-family: 'Source Serif 4', Georgia, Cambria, serif;
+  }
+
+  .font-mono-lab {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Crisp custom scrollbars for split-screen desktop panes */
+@media (min-width: 1024px) {
+  .clinical-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .clinical-scroll::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .clinical-scroll::-webkit-scrollbar-thumb {
+    background: #D7D0C3;
+    border-radius: 9999px;
+  }
+  .clinical-scroll::-webkit-scrollbar-thumb:hover {
+    background: #B8AF9F;
+  }
+}

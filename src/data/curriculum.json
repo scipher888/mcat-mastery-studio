@@ -1,0 +1,2365 @@
+{
+  "title": "Digestive, Immune & Musculoskeletal Systems",
+  "subtitle": "MCAT B/B Integrated Clinical Mastery Studio",
+  "modules": [
+    {
+      "id": 1,
+      "title": "Celiac Disease with Coexisting Polymyositis",
+      "shortTitle": "Celiac & Polymyositis",
+      "gutFocus": "Duodenal Absorption & Villous Surface Area",
+      "immuneFocus": "HLA-DQ2/DQ8, tTG & Type IV CD8⁺ Cytotoxicity",
+      "muscleFocus": "Excitation–Contraction Coupling & Ca²⁺ Stabilization",
+      "accentColor": "#B23A48",
+      "patientTag": "31F • Proximal weakness, perioral tingling, steatorrhea",
+      "briefSections": [
+        {
+          "id": "absorption",
+          "title": "Absorption",
+          "content": "Nearly all nutrient absorption occurs in the small intestine, where circular folds, villi and brush-border microvilli amplify mucosal surface area roughly 600-fold. Glucose and galactose enter enterocytes by SGLT1 (Na+-coupled secondary active transport) and fructose by GLUT5; all three exit basolaterally through GLUT2. Proteins are absorbed as amino acids and as di- and tripeptides via PepT1. Lipids, emulsified by bile salts, form micelles; inside the enterocyte they are re-esterified, packaged into chylomicrons and exported to lacteals. Iron (via DMT1) and calcium are absorbed mainly in the duodenum, folate in the jejunum, and vitamin B12 and bile salts in the terminal ileum. The location of disease therefore predicts the pattern of deficiency."
+        },
+        {
+          "id": "immune",
+          "title": "Immune Responses",
+          "content": "Innate immunity (epithelial barriers, neutrophils, macrophages, NK cells and complement) acts within hours using pattern-recognition receptors such as Toll-like receptors. Adaptive immunity is antigen-specific and has memory. Antigen-presenting cells display exogenous peptides on MHC class II to CD4+ helper T cells, whereas all nucleated cells display endogenous peptides on MHC class I to CD8+ cytotoxic T cells, which kill with perforin and granzymes. With T-cell help, B cells class-switch and differentiate into antibody-secreting plasma cells."
+        },
+        {
+          "id": "autoimmune",
+          "title": "Autoimmune Disease",
+          "content": "Self-tolerance is enforced centrally (thymic negative selection driven by AIRE) and peripherally (regulatory T cells, anergy, deletion). When tolerance fails, damage follows the hypersensitivity patterns: type II (antibodies against cell-surface antigens, e.g., myasthenia gravis), type III (immune complexes, e.g., lupus) and type IV (T-cell mediated, e.g., type 1 diabetes and polymyositis). Celiac disease is the model gut example: gliadin deamidated by tissue transglutaminase binds HLA-DQ2/DQ8, activating CD4+ Th1 cells and cytotoxic intraepithelial lymphocytes that flatten the villi. Autoimmune diseases cluster, so one diagnosis raises the probability of another."
+        },
+        {
+          "id": "muscle",
+          "title": "Muscle Contraction",
+          "content": "Acetylcholine released at the neuromuscular junction opens nicotinic receptors and depolarizes the sarcolemma. The action potential travels down T-tubules, where dihydropyridine receptors mechanically open ryanodine receptors, releasing Ca2+ from the sarcoplasmic reticulum. Ca2+ binds troponin C, tropomyosin shifts, and myosin binds actin. Pi release drives the power stroke and new ATP detaches the head; SERCA then re-sequesters Ca2+ for relaxation. Smooth muscle instead uses Ca2+-calmodulin and myosin light-chain kinase."
+        },
+        {
+          "id": "myopathy",
+          "title": "Primary Disease of Muscle Cells",
+          "content": "Myopathies produce symmetric proximal weakness with preserved sensation and reflexes, distinguishing them from neuropathies and junction disorders. Elevated creatine kinase and aldolase signal sarcolemmal injury. Key examples are Duchenne dystrophy (X-linked loss of dystrophin), polymyositis (endomysial CD8+ T cells attacking MHC I-expressing fibers), dermatomyositis (complement-mediated perifascicular microangiopathy) and McArdle disease (myophosphorylase deficiency). Electromyography, muscle biopsy and autoantibodies such as anti-Jo-1 confirm the diagnosis."
+        }
+      ],
+      "corePrinciples": [
+        "Structure predicts function: surface area governs absorption, and site of damage predicts which nutrient is lost.",
+        "MHC class determines the T-cell partner: class II to CD4+, class I to CD8+.",
+        "Ca2+ is the switch for contraction (troponin C) and a stabilizer of nerve excitability (extracellular).",
+        "Localize weakness first: muscle vs. junction vs. nerve."
+      ],
+      "passage": {
+        "paragraphs": [
+          "A 31-year-old woman presented with eight months of progressive difficulty climbing stairs and rising from a chair, intermittent perioral tingling, and chronic loose, foul-smelling stools. Examination revealed symmetric proximal limb weakness with intact sensation and reflexes, and a positive Chvostek sign. Laboratory results appear in Table 1.",
+          "Duodenal biopsy showed villous atrophy, crypt hyperplasia and intraepithelial lymphocytosis (Figure 1). Muscle biopsy demonstrated endomysial CD8+ T-cell infiltrates surrounding non-necrotic fibers, with diffuse MHC class I upregulation. Repetitive nerve stimulation produced no decremental response.",
+          "Celiac disease with coexisting polymyositis was diagnosed. A strict gluten-free diet, prednisone, and calcium and vitamin D replacement were started; serial markers are shown in Figure 2."
+        ],
+        "tableTitle": "Table 1. Laboratory results at presentation",
+        "labs": [
+          {
+            "test": "Hemoglobin",
+            "patient": "9.8 g/dL",
+            "reference": "12.0 - 16.0 g/dL",
+            "flag": "low"
+          },
+          {
+            "test": "Mean corpuscular volume",
+            "patient": "72 fL",
+            "reference": "80 - 100 fL",
+            "flag": "low"
+          },
+          {
+            "test": "Ferritin",
+            "patient": "6 ng/mL",
+            "reference": "15 - 150 ng/mL",
+            "flag": "low"
+          },
+          {
+            "test": "Total calcium (albumin 3.9 g/dL)",
+            "patient": "7.4 mg/dL",
+            "reference": "8.5 - 10.5 mg/dL",
+            "flag": "low"
+          },
+          {
+            "test": "25-hydroxyvitamin D",
+            "patient": "9 ng/mL",
+            "reference": "30 - 100 ng/mL",
+            "flag": "low"
+          },
+          {
+            "test": "Parathyroid hormone",
+            "patient": "142 pg/mL",
+            "reference": "10 - 65 pg/mL",
+            "flag": "high"
+          },
+          {
+            "test": "Creatine kinase",
+            "patient": "4,800 U/L",
+            "reference": "< 170 U/L",
+            "flag": "high"
+          },
+          {
+            "test": "D-xylose, 5-hour urinary excretion",
+            "patient": "2.1 g",
+            "reference": "> 4.0 g",
+            "flag": "low"
+          },
+          {
+            "test": "Anti-tTG IgA",
+            "patient": "128 U/mL",
+            "reference": "< 4 U/mL",
+            "flag": "high"
+          },
+          {
+            "test": "Anti-Jo-1 antibody",
+            "patient": "Positive",
+            "reference": "Negative",
+            "flag": "abnormal"
+          }
+        ],
+        "figures": [
+          {
+            "id": "m1_fig1",
+            "label": "Figure 1",
+            "caption": "Schematic comparison of normal duodenal mucosa (A) and the patient's biopsy (B). Relative absorptive surface area is shown for each.",
+            "src": "./figures/m1_fig1.png"
+          },
+          {
+            "id": "m1_fig2",
+            "label": "Figure 2",
+            "caption": "Serum creatine kinase (left axis) and anti-tTG IgA (right axis) after initiation of a gluten-free diet, prednisone and calcium/vitamin D replacement. Dotted and dashed lines mark upper reference limits.",
+            "src": "./figures/m1_fig2.png"
+          }
+        ]
+      },
+      "passageSynthesis": "This patient links all three systems. An autoimmune, HLA-restricted T-cell attack flattens the proximal small-bowel mucosa (digestive and immune), producing iron, calcium and vitamin D malabsorption. Hypocalcemia raises nerve excitability (tetany) and drives secondary hyperparathyroidism. A second, cell-mediated autoimmune disease (polymyositis) targets muscle fibers directly, producing proximal weakness and CK leak without a junctional defect. Autoimmune diseases cluster because they share HLA and regulatory-pathway susceptibility.",
+      "summaryPearls": [
+        "Proximal small bowel disease = iron, calcium, folate deficiency; terminal ileal disease = B12 and bile salt loss.",
+        "Abnormal D-xylose = mucosal problem; normal D-xylose with steatorrhea = pancreatic problem.",
+        "Low ionized Ca2+ makes nerves MORE excitable (tetany, Chvostek, Trousseau, long QT).",
+        "Polymyositis = endomysial CD8+ T cells and MHC I (type IV); dermatomyositis = perifascicular complement microangiopathy.",
+        "Myopathy: high CK, no decrement. Myasthenia: normal CK, decrement, fatigability.",
+        "Skeletal muscle switch = Ca2+ on troponin C; smooth muscle switch = Ca2+-calmodulin-MLCK.",
+        "Celiac disease: HLA-DQ2/DQ8, tTG deamidation, check total IgA, biopsy while still eating gluten.",
+        "PTH: raises 1-alpha-hydroxylase, causes phosphaturia, and increases distal Ca2+ reabsorption."
+      ],
+      "questions": [
+        {
+          "id": "m1_q1",
+          "moduleId": 1,
+          "number": 1,
+          "stem": "Which statement best describes the role of tissue transglutaminase (tTG) in the immunopathogenesis of this patient's intestinal disease?",
+          "choices": {
+            "A": "It cleaves gliadin into short peptides that are directly cytotoxic to enterocytes.",
+            "B": "It deamidates glutamine residues in gliadin peptides, increasing their binding affinity for HLA-DQ2/DQ8 on antigen-presenting cells.",
+            "C": "It cross-links IgA to the brush border, activating complement through the classical pathway.",
+            "D": "It acts as a superantigen that nonspecifically activates CD4+ T cells regardless of antigen specificity."
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "Gliadin is proline- and glutamine-rich and RESISTS proteolysis; tTG is not a protease. Long undigested peptides, not tTG-generated fragments, reach the lamina propria, and injury is immune mediated rather than direct toxicity.",
+            "B": "tTG converts neutral glutamine to negatively charged glutamate. The HLA-DQ2/DQ8 peptide-binding groove has positively charged pockets that favor negatively charged residues, so deamidated gliadin is presented far more efficiently on MHC II, driving a gluten-specific CD4+ Th1 response.",
+            "C": "Celiac disease is not a complement-driven, type III-like injury. Anti-tTG IgA is a useful diagnostic marker, but the antibodies are not the main effectors of villous damage.",
+            "D": "Superantigens (e.g., staphylococcal TSST-1) bridge MHC II and the T-cell receptor V-beta region outside the groove. The gluten response is antigen-specific and HLA-restricted."
+          },
+          "clinicalImplication": "Nearly all celiac patients carry HLA-DQ2 or DQ8, so negative HLA typing essentially excludes celiac disease (high negative predictive value), while positive typing is common in the general population and is NOT diagnostic.",
+          "clinicalPearl": "Check total IgA when ordering anti-tTG IgA: selective IgA deficiency is about 10 to 15 times more common in celiac disease and causes false-negative serology. Use deamidated gliadin peptide IgG in that case.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m1_q2",
+          "moduleId": 1,
+          "number": 2,
+          "stem": "The abnormal D-xylose result in Table 1 most strongly indicates that this patient's malabsorption results from:",
+          "choices": {
+            "A": "exocrine pancreatic insufficiency reducing lipase and protease secretion.",
+            "B": "bile salt deficiency caused by disease of the terminal ileum.",
+            "C": "impaired micelle formation secondary to cholestatic liver disease.",
+            "D": "loss of absorptive surface area in the proximal small-intestinal mucosa."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "D-xylose is a pentose absorbed passively WITHOUT pancreatic enzyme digestion. In pancreatic insufficiency the D-xylose test is normal even though fecal fat is high; that contrast is the purpose of the test.",
+            "B": "Bile salt loss impairs fat micelles, not passive monosaccharide uptake. Ileal disease also produces B12 deficiency, which is not the pattern here.",
+            "C": "Cholestasis impairs lipid emulsification but does not affect D-xylose absorption across intact mucosa.",
+            "D": "Low urinary D-xylose excretion after an oral load means the sugar never crossed the mucosa. With Figure 1 showing villous flattening (surface area reduced to about 15 to 20 percent of normal), this is mucosal, proximal small-bowel malabsorption."
+          },
+          "clinicalImplication": "The D-xylose test separates mucosal (celiac disease, tropical sprue, Whipple disease) from luminal or pancreatic causes (chronic pancreatitis, cystic fibrosis). Small-intestinal bacterial overgrowth can also lower results because bacteria consume xylose, so the test normalizes after antibiotics in that setting.",
+          "clinicalPearl": "Normal D-xylose plus steatorrhea points toward the pancreas; abnormal D-xylose points toward the mucosa. Confirm celiac disease with duodenal biopsy while the patient is still eating gluten.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m1_q3",
+          "moduleId": 1,
+          "number": 3,
+          "stem": "The patient's perioral tingling and positive Chvostek sign are best explained by:",
+          "choices": {
+            "A": "reduced extracellular Ca2+ lowering the threshold for voltage-gated Na+ channel activation in peripheral nerves.",
+            "B": "reduced Ca2+ entry through L-type channels, which causes sustained skeletal muscle contraction.",
+            "C": "elevated parathyroid hormone directly depolarizing alpha motor neurons.",
+            "D": "hyperkalemia from muscle fiber breakdown depolarizing the resting membrane potential."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Extracellular Ca2+ normally screens negative surface charges on the outer face of Na+ channels, stabilizing them. When ionized Ca2+ falls, less depolarization is needed to open Na+ channels, so nerves fire spontaneously: paresthesias, facial twitch on tapping the facial nerve (Chvostek) and carpopedal spasm (Trousseau).",
+            "B": "Skeletal muscle contraction depends on SR Ca2+ release via DHPR-RyR1 coupling, not on extracellular Ca2+ influx. Reduced influx would weaken, not sustain, contraction; tetany here is neural in origin.",
+            "C": "PTH acts on bone and kidney through PTH1R; it has no direct excitatory effect on motor neurons. Its rise is compensatory.",
+            "D": "Polymyositis with a CK of 4,800 is not rhabdomyolysis-level necrosis, and hyperkalemia causes weakness and arrhythmia, not Chvostek sign."
+          },
+          "clinicalImplication": "Hypocalcemia from malabsorption also prolongs the QT interval (lengthened phase 2 plateau) and can trigger seizures or laryngospasm. Always correct for albumin or measure ionized Ca2+; here albumin is normal, so the low total calcium is real.",
+          "clinicalPearl": "Correct magnesium alongside calcium: hypomagnesemia (common in malabsorption) impairs PTH secretion and action, making hypocalcemia refractory to calcium alone.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m1_q4",
+          "moduleId": 1,
+          "number": 4,
+          "stem": "Which immune mechanism is most consistent with the patient's muscle biopsy findings?",
+          "choices": {
+            "A": "Type II hypersensitivity: autoantibodies directed against postsynaptic acetylcholine receptors",
+            "B": "Type III hypersensitivity: immune complex deposition in perimysial vessels with perifascicular atrophy",
+            "C": "Type IV hypersensitivity: MHC class I-restricted CD8+ T cells releasing perforin and granzymes onto muscle fibers",
+            "D": "Type I hypersensitivity: IgE-mediated mast cell degranulation within the endomysium"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "This describes myasthenia gravis, a neuromuscular junction disorder with fatigable weakness, ptosis and a decremental response, which the passage explicitly excludes.",
+            "B": "Perifascicular atrophy with complement (C5b-9) deposition in perimysial capillaries is the hallmark of DERMATOMYOSITIS, a humoral microangiopathy; skin findings (heliotrope rash, Gottron papules) would be expected.",
+            "C": "Endomysial CD8+ T cells invading non-necrotic fibers that aberrantly up-regulate MHC class I is the classic picture of polymyositis, a cell-mediated (delayed-type, type IV) autoimmune myopathy.",
+            "D": "IgE and mast cells mediate immediate hypersensitivity such as anaphylaxis and asthma; they do not cause chronic inflammatory myopathy."
+          },
+          "clinicalImplication": "Anti-Jo-1 (anti-histidyl-tRNA synthetase) defines the antisynthetase syndrome: myositis, interstitial lung disease, mechanic's hands, Raynaud phenomenon and arthritis. This patient needs pulmonary function testing and chest CT.",
+          "clinicalPearl": "Inflammatory myopathies, especially dermatomyositis, are associated with occult malignancy. Age-appropriate cancer screening is part of the work-up.",
+          "teachingTableIds": [
+            "m1_t1"
+          ]
+        },
+        {
+          "id": "m1_q5",
+          "moduleId": 1,
+          "number": 5,
+          "stem": "The patient's markedly elevated serum creatine kinase most directly reflects:",
+          "choices": {
+            "A": "loss of sarcolemmal integrity allowing cytosolic enzymes to leak from injured muscle fibers.",
+            "B": "increased creatine kinase transcription to meet the ATP demand of hypercontractile fibers.",
+            "C": "hepatic synthesis of creatine kinase in response to circulating inflammatory cytokines.",
+            "D": "reduced renal clearance of creatine kinase from rhabdomyolysis-induced acute kidney injury."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "CK is a cytosolic enzyme (phosphocreatine + ADP -> creatine + ATP). Cytotoxic T-cell attack disrupts the sarcolemma, and CK (with aldolase, AST, ALT and LDH) spills into plasma. Its level tracks active fiber injury.",
+            "B": "Weak, inflamed fibers are not hypercontractile, and increased intracellular expression would not raise serum levels without membrane damage.",
+            "C": "CK is not an acute-phase reactant; the liver makes CRP, fibrinogen and hepcidin in response to IL-6, but not CK.",
+            "D": "There is no evidence of kidney injury, and CK is cleared mainly by the reticuloendothelial system, not by renal filtration."
+          },
+          "clinicalImplication": "CK-MM dominates in skeletal muscle and CK-MB in myocardium. An isolated AST/ALT rise in a myositis patient may be muscular, not hepatic, so check CK before blaming the liver or ordering a liver biopsy.",
+          "clinicalPearl": "Statins can cause a necrotizing autoimmune myopathy (anti-HMGCR antibodies) that persists after stopping the drug; always review medications in a patient with high CK.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m1_q6",
+          "moduleId": 1,
+          "number": 6,
+          "stem": "Which finding most reliably distinguishes this patient's weakness from that of myasthenia gravis?",
+          "choices": {
+            "A": "Proximal predominance of the limb weakness",
+            "B": "Preserved sensation in all four limbs",
+            "C": "Absence of a decremental response on repetitive nerve stimulation together with an elevated CK",
+            "D": "Presence of a circulating autoantibody"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Myasthenia gravis also commonly affects proximal limbs, so distribution alone does not separate the two.",
+            "B": "Sensation is preserved in BOTH myopathies and junction disorders, which spare sensory nerves; it separates them from neuropathy, not from each other.",
+            "C": "In myasthenia, antibodies against AChR reduce end-plate potentials, so successive stimuli at 2 to 3 Hz produce a progressive fall in compound muscle action potential (decrement), and CK is normal because fibers are intact. Primary myopathy shows no decrement and an elevated CK.",
+            "D": "Both diseases are autoimmune with characteristic antibodies (anti-AChR or anti-MuSK versus anti-Jo-1), so antibody presence per se does not discriminate."
+          },
+          "clinicalImplication": "Localization drives the work-up: muscle (high CK, myopathic EMG, biopsy), junction (fatigability, ocular signs, decrement), nerve (sensory loss, reduced reflexes, abnormal conduction studies). See the localization table below.",
+          "clinicalPearl": "Ptosis and diplopia that worsen through the day suggest the junction; ocular muscles are typically spared in polymyositis.",
+          "teachingTableIds": [
+            "m1_t2"
+          ]
+        },
+        {
+          "id": "m1_q7",
+          "moduleId": 1,
+          "number": 7,
+          "stem": "In the patient's normal skeletal muscle, which event immediately permits myosin heads to bind actin?",
+          "choices": {
+            "A": "Ca2+ binding to calmodulin, activating myosin light-chain kinase",
+            "B": "Ca2+ binding to troponin C, shifting tropomyosin away from the myosin-binding sites on actin",
+            "C": "ATP binding to the myosin head, triggering cross-bridge detachment",
+            "D": "Ca2+ release from the sarcoplasmic reticulum through phospholamban channels"
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "This is the regulatory mechanism of SMOOTH muscle, which lacks troponin. Skeletal muscle regulation is thin-filament based.",
+            "B": "Ca2+ binding to troponin C causes a conformational change in the troponin complex that pulls tropomyosin deeper into the actin groove, uncovering the binding sites so cocked myosin heads (ADP + Pi bound) can attach.",
+            "C": "ATP binding causes DETACHMENT of myosin from actin; this is why ATP depletion after death produces rigor mortis.",
+            "D": "Phospholamban is not a channel; it is a cardiac regulator of SERCA. Skeletal SR Ca2+ release occurs through ryanodine receptors (RyR1)."
+          },
+          "clinicalImplication": "Gain-of-function RyR1 mutations cause malignant hyperthermia when exposed to volatile anesthetics or succinylcholine: uncontrolled SR Ca2+ release, rigidity, hypercarbia and hyperthermia. Dantrolene blocks RyR1.",
+          "clinicalPearl": "Cardiac troponin I and T are distinct isoforms released by myocardial necrosis; they are the preferred biomarkers for myocardial infarction, whereas skeletal muscle injury raises CK.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m1_q8",
+          "moduleId": 1,
+          "number": 8,
+          "stem": "The patient's microcytic anemia, often an early manifestation of celiac disease, is best explained by:",
+          "choices": {
+            "A": "impaired vitamin B12 absorption in the terminal ileum.",
+            "B": "chronic gastrointestinal blood loss from ulcerated colonic mucosa.",
+            "C": "suppressed hepcidin causing internalization and degradation of ferroportin.",
+            "D": "predominant duodenal and proximal jejunal involvement, the principal site of non-heme iron uptake via DMT1."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "B12 deficiency produces MACROCYTIC (megaloblastic) anemia, and celiac disease is proximal and usually spares the ileum.",
+            "B": "Celiac disease affects the small bowel mucosa and does not typically cause ulcerated colonic bleeding; the iron deficiency is absorptive.",
+            "C": "Hepcidin INDUCES ferroportin internalization. Suppressed hepcidin (as in iron deficiency) does the opposite, increasing ferroportin and iron export. Elevated hepcidin is the mechanism of anemia of chronic inflammation.",
+            "D": "Ferric iron is reduced by duodenal cytochrome b (Dcytb) and taken up by DMT1 on duodenal enterocytes, then exported by ferroportin. Celiac damage is most severe proximally, so iron (and calcium) absorption fails first; MCV 72 fL and ferritin 6 ng/mL confirm iron deficiency."
+          },
+          "clinicalImplication": "Unexplained iron-deficiency anemia that does not respond to oral iron is a classic reason to test for celiac disease, especially in young women and in men or post-menopausal women without bleeding.",
+          "clinicalPearl": "Ferritin below 15 ng/mL is essentially diagnostic of iron deficiency; because ferritin is an acute-phase reactant, a normal value does not exclude deficiency when inflammation is present.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m1_q9",
+          "moduleId": 1,
+          "number": 9,
+          "stem": "Based on Figure 2, which conclusion is best supported?",
+          "choices": {
+            "A": "Normalization of anti-tTG IgA caused the decline in serum CK.",
+            "B": "Serum CK declined more slowly, as a percentage of baseline, than anti-tTG IgA.",
+            "C": "Serum CK fell by more than 90 percent over six months, while anti-tTG IgA remained above its upper reference limit.",
+            "D": "Anti-tTG IgA had returned to its reference range by month 3."
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "The graph shows parallel declines during combined therapy; it cannot establish causation, and the two diseases have separate effectors and treatments.",
+            "B": "CK fell from 4,800 to 400 U/L by month 3 (about 92 percent), while tTG fell from 128 to 38 U/mL (about 70 percent). CK declined FASTER, not slower.",
+            "C": "CK fell from 4,800 to 180 U/L (about 96 percent reduction), near its 170 U/L limit, while tTG at month 6 was 12 U/mL, still above the 4 U/mL limit.",
+            "D": "At month 3, tTG was 38 U/mL, nearly ten times the upper limit."
+          },
+          "clinicalImplication": "Glucocorticoids suppress myositis within weeks, but anti-tTG IgA falls slowly over 6 to 24 months on a gluten-free diet; mucosal healing may lag even further. Persistently high titers after a year suggest ongoing gluten exposure.",
+          "clinicalPearl": "Follow CK and, more importantly, muscle strength in myositis; steroid myopathy can cause new weakness WITH a normal CK, which can be mistaken for disease relapse.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m1_q10",
+          "moduleId": 1,
+          "number": 10,
+          "stem": "Given the patient's low 25-hydroxyvitamin D and elevated PTH, which renal response is expected?",
+          "choices": {
+            "A": "Increased 1-alpha-hydroxylase activity and increased urinary phosphate excretion",
+            "B": "Decreased 1-alpha-hydroxylase activity and increased calcium excretion in the distal tubule",
+            "C": "Increased reabsorption of phosphate in the proximal tubule",
+            "D": "Decreased cAMP production in proximal tubular cells"
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "PTH acts on proximal tubule PTH1R (Gs -> cAMP) to up-regulate 1-alpha-hydroxylase (CYP27B1), raising calcitriol, and to remove NaPi-IIa cotransporters from the apical membrane, causing phosphaturia. Distal Ca2+ reabsorption also increases.",
+            "B": "PTH increases, not decreases, 1-alpha-hydroxylase and increases distal Ca2+ REABSORPTION, which conserves calcium.",
+            "C": "PTH decreases proximal phosphate reabsorption; that phosphaturia prevents calcium-phosphate precipitation as bone is resorbed.",
+            "D": "PTH signals through Gs and raises cAMP; urinary cAMP actually increases. Decreased cAMP is the opposite of the expected response."
+          },
+          "clinicalImplication": "Secondary hyperparathyroidism from malabsorption produces low or normal calcium, LOW phosphate and high alkaline phosphatase, the biochemical profile of osteomalacia. Celiac patients need DEXA scanning.",
+          "clinicalPearl": "Remember the mnemonic: PTH = Phosphate Trashing Hormone. In primary hyperparathyroidism calcium is HIGH; in secondary hyperparathyroidism from vitamin D deficiency calcium is low-normal.",
+          "teachingTableIds": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Crohn Disease after Ileal Resection with McArdle Disease",
+      "shortTitle": "Crohn & McArdle Disease",
+      "gutFocus": "Terminal Ileum, B12 Relay & Enterohepatic Bile Salts",
+      "immuneFocus": "Mucosal Innate Barriers, Th1/Th17 & IBD Biologics",
+      "muscleFocus": "Muscle Glycogenolysis, Bioenergetics & Second Wind",
+      "accentColor": "#C48723",
+      "patientTag": "19M • 60-cm ileal resection, diarrhea, exercise cramps",
+      "briefSections": [
+        {
+          "id": "absorption",
+          "title": "Absorption",
+          "content": "Fat digestion depends on pancreatic lipase with its cofactor colipase and on conjugated bile salts, which form micelles that ferry monoglycerides, fatty acids and vitamins A, D, E and K to the brush border. About 95 percent of bile salts are reclaimed in the terminal ileum by the apical sodium-dependent bile acid transporter (ASBT) and recycled to the liver several times daily: the enterohepatic circulation. Vitamin B12 follows a relay: haptocorrin protects it in the stomach, pancreatic proteases release it, and intrinsic factor carries it to cubilin receptors in the terminal ileum. The colon absorbs water and Na+; luminal secretagogues drive Cl- secretion through CFTR, with water following."
+        },
+        {
+          "id": "immune",
+          "title": "Immune Responses",
+          "content": "CD4+ helper subsets direct the response. Th1 cells (IL-12 induced; IFN-gamma) activate macrophages and build granulomas; Th2 cells (IL-4, IL-5, IL-13) drive IgE and eosinophils; Th17 cells (IL-23 maintained; IL-17) recruit neutrophils at mucosal surfaces; FOXP3+ regulatory T cells restrain all three with IL-10 and TGF-beta. In the gut, M cells sample antigen into Peyer's patches, and dimeric secretory IgA neutralizes microbes without inflaming the mucosa. TNF-alpha, released by activated macrophages, sustains granulomas and endothelial adhesion."
+        },
+        {
+          "id": "autoimmune",
+          "title": "Immune-Mediated and Autoimmune Disease",
+          "content": "Crohn disease is a dysregulated Th1/Th17 response to commensal flora in genetically susceptible hosts (e.g., NOD2 variants that impair bacterial sensing). It is transmural, discontinuous (skip lesions), granulomatous and favors the terminal ileum. Ulcerative colitis is mucosal, continuous from the rectum and lacks granulomas. Biologic therapies target the pathway: anti-TNF antibodies, anti-IL-12/23 antibodies, and anti-alpha4-beta7 integrin antibodies that block gut lymphocyte homing. Blocking TNF can reactivate latent tuberculosis."
+        },
+        {
+          "id": "muscle",
+          "title": "Muscle Contraction and Energetics",
+          "content": "Myosin detaches from actin only when ATP binds, so ATP is needed both for the power stroke and for relaxation. Muscle draws on phosphocreatine for seconds, on anaerobic glycolysis from glycogen for up to about two minutes, and on oxidative phosphorylation of glucose and fatty acids for sustained work. Type I fibers are slow and oxidative; type IIx fibers are fast, glycolytic and glycogen-dependent. Force is graded by motor-unit recruitment (the size principle) and by summation toward tetanus."
+        },
+        {
+          "id": "myopathy",
+          "title": "Primary Disease of Muscle Cells",
+          "content": "Duchenne dystrophy results from frameshift deletions in dystrophin, an X-linked gene (Gowers sign, calf pseudohypertrophy), whereas in-frame deletions cause milder Becker dystrophy. Myotonic dystrophy is an autosomal dominant CTG repeat expansion showing anticipation. Metabolic myopathies cause exercise intolerance: McArdle disease (myophosphorylase deficiency) during brief intense effort, and CPT II deficiency during prolonged fasting exercise. Mitochondrial myopathies show maternal inheritance and ragged red fibers."
+        }
+      ],
+      "corePrinciples": [
+        "Location of bowel disease predicts the deficit: terminal ileum = B12 and bile salts.",
+        "Each T-helper subset has a signature cytokine, and each biologic blocks one of them.",
+        "ATP is required to DETACH myosin and to pump Ca2+ back; no ATP means contracture.",
+        "Match the exercise trigger to the fuel: brief and intense = glycogen; prolonged = fatty acids."
+      ],
+      "passage": {
+        "paragraphs": [
+          "A 19-year-old man with ileocolonic Crohn disease, who had undergone a 60-cm terminal ileal resection two years earlier and is maintained on infliximab, presented with watery diarrhea, symmetric paresthesias in both feet and macrocytic anemia. Laboratory results are shown in Table 1. Because a bile acid-related mechanism was suspected, bile acid retention and fecal fat studies were performed (Figure 1).",
+          "He also reported painful muscle cramps and cola-colored urine after sprinting, but noted that if he rested briefly and resumed at a lower intensity, he could continue exercising. Prolonged walking and fasting never provoked symptoms. Resting serum CK was 1,900 U/L, and a forearm exercise test was performed (Figure 2).",
+          "Muscle biopsy showed subsarcolemmal glycogen accumulation, and genetic testing identified biallelic loss-of-function variants in PYGM, the gene encoding muscle glycogen phosphorylase. He was counseled to avoid maximal isometric exertion, to take oral sucrose before planned exercise, and to maintain regular moderate aerobic training."
+        ],
+        "tableTitle": "Table 1. Laboratory results at presentation",
+        "labs": [
+          {
+            "test": "Hemoglobin",
+            "patient": "10.4 g/dL",
+            "reference": "13.5 - 17.5 g/dL",
+            "flag": "low"
+          },
+          {
+            "test": "Mean corpuscular volume",
+            "patient": "112 fL",
+            "reference": "80 - 100 fL",
+            "flag": "high"
+          },
+          {
+            "test": "Serum vitamin B12",
+            "patient": "110 pg/mL",
+            "reference": "200 - 900 pg/mL",
+            "flag": "low"
+          },
+          {
+            "test": "Methylmalonic acid",
+            "patient": "1.8 micromol/L",
+            "reference": "< 0.4 micromol/L",
+            "flag": "high"
+          },
+          {
+            "test": "Homocysteine",
+            "patient": "32 micromol/L",
+            "reference": "5 - 15 micromol/L",
+            "flag": "high"
+          },
+          {
+            "test": "Serum folate",
+            "patient": "12 ng/mL",
+            "reference": "> 4 ng/mL",
+            "flag": "normal"
+          },
+          {
+            "test": "Creatine kinase (rest)",
+            "patient": "1,900 U/L",
+            "reference": "< 200 U/L",
+            "flag": "high"
+          },
+          {
+            "test": "Urinalysis (post-exercise)",
+            "patient": "Dipstick heme 3+, 0-2 RBC/hpf",
+            "reference": "Negative heme",
+            "flag": "abnormal"
+          },
+          {
+            "test": "QuantiFERON-TB (pre-infliximab)",
+            "patient": "Negative",
+            "reference": "Negative",
+            "flag": "normal"
+          }
+        ],
+        "figures": [
+          {
+            "id": "m2_fig1",
+            "label": "Figure 1",
+            "caption": "(A) Seven-day retention of a radiolabeled bile acid analog (SeHCAT). (B) 72-hour fecal fat on a 100 g/day fat diet, including a comparison value for patients with ileal resections longer than 100 cm. Dashed lines mark diagnostic thresholds.",
+            "src": "./figures/m2_fig1.png"
+          },
+          {
+            "id": "m2_fig2",
+            "label": "Figure 2",
+            "caption": "Forearm exercise test. Venous lactate (A) and ammonia (B) after one minute of maximal handgrip in the patient and a healthy control.",
+            "src": "./figures/m2_fig2.png"
+          }
+        ]
+      },
+      "passageSynthesis": "This case shows two unrelated diseases that both come down to failed transport or failed fuel delivery. Crohn disease, a Th1/Th17 transmural process, destroyed the terminal ileum, the only site of ASBT-mediated bile acid uptake and of cubilin-mediated B12 uptake. That loss explains the secretory bile acid diarrhea and the B12 deficiency (macrocytosis, high MMA and homocysteine, neuropathy). Separately, inherited myophosphorylase deficiency (McArdle disease) blocks glycogen breakdown in skeletal muscle. During sprints, the type IIx fibers run out of ATP, causing contracture, CK release and myoglobinuria, and rescue comes only when blood-borne fuels arrive (second wind).",
+      "summaryPearls": [
+        "Terminal ileum = ASBT (bile acids) and cubilin (IF-B12). Under 100 cm resected = bile acid diarrhea; over 100 cm = steatorrhea.",
+        "B12 deficiency: high MMA AND homocysteine; folate deficiency: high homocysteine only.",
+        "Crohn = transmural, skip lesions, granulomas, Th1/Th17, NOD2; UC = mucosal, continuous, rectum first.",
+        "Anti-TNF therapy: screen for latent TB and hepatitis B first.",
+        "Forearm test: flat lactate + high ammonia = glycogenolytic block (McArdle); the reverse = myoadenylate deaminase deficiency.",
+        "ATP binding detaches myosin; ATP depletion = rigor and contracture.",
+        "Myoglobinuria: heme-positive dipstick without RBCs; risk of acute kidney injury.",
+        "Size principle: type I units recruited first; type IIx glycolytic units for sprints."
+      ],
+      "questions": [
+        {
+          "id": "m2_q1",
+          "moduleId": 2,
+          "number": 1,
+          "stem": "Which mechanism best explains this patient's watery diarrhea?",
+          "choices": {
+            "A": "Osmotic diarrhea from secondary lactase deficiency in the jejunum",
+            "B": "Steatorrhea from depletion of the total bile acid pool beyond hepatic synthetic capacity",
+            "C": "Unabsorbed bile acids entering the colon and stimulating cAMP-mediated Cl- and water secretion",
+            "D": "A bacterial enterotoxin that ADP-ribosylates Gs alpha in enterocytes"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Lactase deficiency produces osmotic diarrhea with a high stool osmotic gap that stops with fasting. Nothing in the passage points to jejunal brush-border injury, and the resection removed ileum, not jejunum.",
+            "B": "Pool depletion with marked steatorrhea occurs after resections LONGER than about 100 cm. Figure 1B shows only mild fat malabsorption (9 g/day) compared with the more than 100 cm comparison (31 g/day).",
+            "C": "With 60 cm of ileum gone, ASBT capacity is lost (SeHCAT 4 percent), but the liver up-regulates synthesis (less FGF19 feedback) and keeps the pool nearly intact. Excess dihydroxy bile acids reach the colon, raise colonocyte cAMP, open CFTR Cl- channels, and cause secretory (bile acid) diarrhea.",
+            "D": "Cholera toxin acts this way, producing profuse rice-water stool, but it is an acute infection and does not fit a post-resection chronic picture."
+          },
+          "clinicalImplication": "Bile acid diarrhea responds to bile acid sequestrants (cholestyramine, colesevelam), which bind bile acids in the lumen. In large resections the same drugs WORSEN steatorrhea by further shrinking the pool.",
+          "clinicalPearl": "Ask about the length of the resection: under 100 cm points to a bile acid binder; over 100 cm points to a low-fat diet with medium-chain triglycerides, which are absorbed directly into portal blood without micelles.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m2_q2",
+          "moduleId": 2,
+          "number": 2,
+          "stem": "The patient's macrocytic anemia and foot paresthesias, together with the data in Table 1, are best explained by:",
+          "choices": {
+            "A": "loss of ileal cubilin receptors for the intrinsic factor-B12 complex, impairing methylmalonyl-CoA mutase and methionine synthase.",
+            "B": "folate malabsorption in the jejunum, impairing thymidylate synthesis.",
+            "C": "autoantibodies against gastric parietal cells and intrinsic factor.",
+            "D": "reduced duodenal DMT1-mediated iron uptake."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "The IF-B12 complex is absorbed only by cubilin-amnionless receptors in the terminal ileum. B12 is the cofactor for methionine synthase (homocysteine -> methionine, regenerating tetrahydrofolate for DNA synthesis) and for methylmalonyl-CoA mutase. Both MMA and homocysteine are high, the combination specific to B12 deficiency. Abnormal fatty acids in myelin cause subacute combined degeneration of the dorsal columns.",
+            "B": "Serum folate is normal, and folate deficiency raises homocysteine but NOT methylmalonic acid; it also does not cause neuropathy.",
+            "C": "This describes pernicious anemia. B12 deficiency here follows from ileal resection, so no gastric autoimmunity is needed to explain it.",
+            "D": "Iron deficiency causes MICROCYTIC anemia; the MCV here is 112 fL."
+          },
+          "clinicalImplication": "Body B12 stores last 3 to 5 years, so deficiency often appears years after ileal resection. These patients need lifelong parenteral (or high-dose oral) B12.",
+          "clinicalPearl": "Giving folate alone to a B12-deficient patient can correct the anemia while neurologic damage progresses. Always check B12 before treating macrocytosis with folate.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m2_q3",
+          "moduleId": 2,
+          "number": 3,
+          "stem": "Which conclusion is best supported by Figure 1?",
+          "choices": {
+            "A": "Fat malabsorption is caused primarily by exocrine pancreatic insufficiency.",
+            "B": "Ileal bile acid reabsorption is preserved, and the steatorrhea is severe.",
+            "C": "The bile acid pool is so depleted that fat absorption is comparable to that after a resection longer than 100 cm.",
+            "D": "Ileal bile acid reabsorption is markedly reduced, yet compensatory hepatic synthesis limits steatorrhea to a mild degree."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "Figure 1 measures bile acid retention and fecal fat; it provides no direct test of pancreatic function, and the clinical setting (ileal resection) explains the findings without pancreatic disease.",
+            "B": "SeHCAT retention is 4 percent (abnormal is under 15 percent), so reabsorption is clearly NOT preserved, and 9 g/day is mild steatorrhea.",
+            "C": "The patient's 9 g/day is far below the 31 g/day comparison value for a resection over 100 cm.",
+            "D": "Low SeHCAT retention shows ASBT loss; fecal fat only slightly over 7 g/day means the liver has largely compensated by increasing synthesis."
+          },
+          "clinicalImplication": "Loss of FGF19 signaling from the resected ileum de-represses hepatic CYP7A1, raising bile acid synthesis; serum C4 (a synthesis intermediate) rises and serves as a blood test for bile acid malabsorption.",
+          "clinicalPearl": "Ileal resection also predisposes to calcium oxalate kidney stones (fatty acids bind luminal Ca2+, freeing oxalate) and to cholesterol gallstones (bile becomes supersaturated with cholesterol).",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m2_q4",
+          "moduleId": 2,
+          "number": 4,
+          "stem": "Before infliximab was started, the patient was screened for latent tuberculosis. This precaution reflects which property of the drug?",
+          "choices": {
+            "A": "It blocks the shared p40 subunit of IL-12 and IL-23.",
+            "B": "It neutralizes TNF-alpha, which macrophages require to maintain granulomas that contain Mycobacterium tuberculosis.",
+            "C": "It blocks the alpha4-beta7 integrin, preventing lymphocyte homing to the gut.",
+            "D": "It inhibits calcineurin, blocking IL-2 transcription in T cells."
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "This is ustekinumab. It also affects Th1 immunity but is not the agent named here.",
+            "B": "Infliximab is a chimeric IgG1 monoclonal antibody against TNF-alpha. TNF keeps macrophages activated and holds granulomas together; neutralizing it lets walled-off bacilli escape, reactivating TB, often as extrapulmonary or disseminated disease.",
+            "C": "This is vedolizumab. Because it is gut-selective, it carries much less systemic infection risk.",
+            "D": "Calcineurin inhibitors (cyclosporine, tacrolimus) are small molecules that block NFAT dephosphorylation; they are not monoclonal antibodies."
+          },
+          "clinicalImplication": "Before any anti-TNF therapy, screen with an interferon-gamma release assay or tuberculin skin test and check hepatitis B serology. Also monitor for anti-drug antibodies, which reduce drug levels and response.",
+          "clinicalPearl": "Biologic suffixes help: -ximab = chimeric, -zumab = humanized, -umab = fully human, -cept = receptor fusion protein (etanercept).",
+          "teachingTableIds": [
+            "m2_t1"
+          ]
+        },
+        {
+          "id": "m2_q5",
+          "moduleId": 2,
+          "number": 5,
+          "stem": "Which immunologic feature best characterizes this patient's intestinal disease?",
+          "choices": {
+            "A": "A Th2-skewed response confined to the mucosa, extending continuously from the rectum",
+            "B": "A Th1/Th17-driven transmural, granulomatous inflammation associated with impaired NOD2-mediated bacterial sensing",
+            "C": "An IgE-mediated type I hypersensitivity to dietary antigens",
+            "D": "Autoantibodies against tissue transglutaminase that cause villous atrophy"
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "This describes ulcerative colitis (atypical Th2, IL-13, mucosal, continuous, rectum-first). It does not involve the terminal ileum (except backwash ileitis) and would not lead to ileal resection.",
+            "B": "Crohn disease is transmural (fistulas, strictures, creeping fat), discontinuous, and often granulomatous, driven by IL-12/IFN-gamma (Th1) and IL-23/IL-17 (Th17). NOD2 loss-of-function impairs Paneth cell defensin production and bacterial clearance.",
+            "C": "Food allergy and eosinophilic disease are IgE/Th2 processes; they do not produce transmural granulomatous ileitis.",
+            "D": "This describes celiac disease, which affects the proximal small bowel and is gluten-triggered."
+          },
+          "clinicalImplication": "Transmural inflammation explains Crohn complications: strictures with obstruction, fistulas (enterovesical, perianal), abscesses, and repeated resections that lead to short bowel syndrome.",
+          "clinicalPearl": "Smoking WORSENS Crohn disease but is paradoxically protective in ulcerative colitis, a classic exam contrast.",
+          "teachingTableIds": [
+            "m2_t2"
+          ]
+        },
+        {
+          "id": "m2_q6",
+          "moduleId": 2,
+          "number": 6,
+          "stem": "The forearm exercise results in Figure 2 most specifically indicate a block in:",
+          "choices": {
+            "A": "carnitine palmitoyltransferase II, which transfers long-chain fatty acids into the mitochondrial matrix.",
+            "B": "pyruvate dehydrogenase, which links glycolysis to the citric acid cycle.",
+            "C": "myoadenylate deaminase, which converts AMP to IMP and ammonia.",
+            "D": "myophosphorylase, which releases glucose-1-phosphate from muscle glycogen."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "CPT II deficiency impairs fatty acid oxidation. Glycogenolysis is intact, so lactate rises NORMALLY on a brief ischemic test; symptoms come with prolonged exercise or fasting.",
+            "B": "A PDH block diverts pyruvate to lactate, so lactate would rise MORE than normal, not stay flat.",
+            "C": "Myoadenylate deaminase deficiency produces the opposite pattern: normal lactate rise with NO ammonia rise.",
+            "D": "Without myophosphorylase, glycogen cannot feed glycolysis during ischemic exercise, so lactate stays flat (Figure 2A). The resulting energy crisis drives the purine nucleotide cycle (AMP -> IMP + NH3), producing an exaggerated ammonia rise (Figure 2B)."
+          },
+          "clinicalImplication": "A flat lactate with exaggerated ammonia is the diagnostic signature of a glycogenolytic or glycolytic block (McArdle disease; Tarui disease, PFK deficiency, looks similar). Ammonia is the internal control showing adequate effort.",
+          "clinicalPearl": "Liver glycogen phosphorylase (Hers disease, GSD VI) is a different gene; McArdle patients have normal fasting glucose because hepatic glycogenolysis is intact.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m2_q7",
+          "moduleId": 2,
+          "number": 7,
+          "stem": "The patient's ability to continue exercising after a brief rest (the 'second wind' phenomenon) is best explained by:",
+          "choices": {
+            "A": "increased muscle blood flow delivering blood-borne glucose and free fatty acids that bypass the need for glycogen breakdown.",
+            "B": "oxidation of accumulated intramuscular lactate as an alternative fuel.",
+            "C": "compensatory up-regulation of myophosphorylase activity during rest.",
+            "D": "a shift to anaerobic glycolysis using glycogen stored in type IIx fibers."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "After about 8 to 10 minutes of exercise, vasodilation and sympathetic lipolysis increase delivery of glucose (taken up by GLUT4 and phosphorylated by hexokinase, entering glycolysis BELOW the block) and free fatty acids for oxidation. Oxidative ATP supply then supports lower-intensity work.",
+            "B": "Little lactate is produced in McArdle disease (Figure 2A), so there is none to oxidize.",
+            "C": "Biallelic loss-of-function variants mean there is no functional enzyme to up-regulate.",
+            "D": "Glycogen in all fiber types is inaccessible because the enzyme is absent; that is the defect itself."
+          },
+          "clinicalImplication": "Oral sucrose taken 30 to 40 minutes before planned exercise improves tolerance in McArdle disease by supplying blood glucose. Regular moderate aerobic training is recommended, and isometric or maximal efforts are avoided.",
+          "clinicalPearl": "Glucose entering as glucose-6-phosphate via hexokinase skips the myophosphorylase step entirely; metabolic map tracing like this is a favorite MCAT reasoning task.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m2_q8",
+          "moduleId": 2,
+          "number": 8,
+          "stem": "The painful cramps the patient experiences during sprinting are best explained by:",
+          "choices": {
+            "A": "excessive Ca2+ influx through sarcolemmal L-type channels, causing tetanic contraction.",
+            "B": "hyperexcitability of alpha motor neurons producing high-frequency discharges.",
+            "C": "ATP depletion that prevents myosin detachment from actin and Ca2+ reuptake by SERCA, producing a contracture.",
+            "D": "excess acetylcholine accumulation at the neuromuscular junction."
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Skeletal muscle contraction is driven by SR Ca2+ release, not sarcolemmal Ca2+ influx; L-type channels act mainly as voltage sensors.",
+            "B": "Neurally driven cramps are electrically ACTIVE on EMG. McArdle contractures are electrically SILENT, showing the problem is inside the fiber.",
+            "C": "ATP binding is required to release myosin from actin and to power SERCA. When ATP falls, cross-bridges lock in the rigor state and cytosolic Ca2+ stays high, producing a sustained, painful, electrically silent contracture (Classic Graphic 3).",
+            "D": "Acetylcholinesterase inhibition (e.g., organophosphates) causes fasciculations and then depolarizing paralysis, not exercise-locked contractures."
+          },
+          "clinicalImplication": "Electrically silent contracture distinguishes metabolic myopathy from ordinary cramps. The same ATP-detachment principle explains rigor mortis.",
+          "clinicalPearl": "Brody disease (SERCA1 deficiency) causes exercise-induced stiffness from slow relaxation, another example of ATP-dependent Ca2+ handling failure.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m2_q9",
+          "moduleId": 2,
+          "number": 9,
+          "stem": "Which finding on the post-exercise urinalysis would be expected, and what is its main clinical risk?",
+          "choices": {
+            "A": "Bilirubinuria from hemolysis, with risk of pigment gallstones",
+            "B": "Hematuria from glomerulonephritis, with risk of nephritic syndrome",
+            "C": "Hemoglobinuria from intravascular hemolysis, with low serum haptoglobin",
+            "D": "Heme-positive dipstick with few red cells, reflecting myoglobinuria, with risk of acute kidney injury"
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "Bilirubin comes from heme breakdown in hemolysis; the dark urine here follows muscle injury, not red cell destruction.",
+            "B": "Glomerular hematuria shows red cells and red cell casts on microscopy; this patient has a 3+ heme dipstick with only 0 to 2 RBCs per high-power field.",
+            "C": "Hemoglobinuria also gives a heme-positive dipstick without red cells, but it requires intravascular hemolysis, which is not the mechanism here; plasma would be pink and haptoglobin low.",
+            "D": "Myoglobin (17 kDa) is freely filtered, reacts with the heme dipstick, and is toxic to tubules: it causes direct oxidant injury, precipitates with Tamm-Horsfall protein in acidic urine to form casts, and scavenges nitric oxide, causing vasoconstriction."
+          },
+          "clinicalImplication": "Rhabdomyolysis is managed with aggressive isotonic fluids to keep urine output high; watch for hyperkalemia, hyperphosphatemia and early HYPOcalcemia (Ca2+ deposits in injured muscle).",
+          "clinicalPearl": "Plasma color helps: myoglobin is cleared quickly so plasma stays clear, while free hemoglobin binds haptoglobin and turns plasma pink.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m2_q10",
+          "moduleId": 2,
+          "number": 10,
+          "stem": "Which muscle fibers are most dependent on the defective enzyme during the sprinting that triggers this patient's symptoms?",
+          "choices": {
+            "A": "Type I (slow oxidative) fibers, which rely mainly on glycogen for sustained contraction",
+            "B": "Type IIx (fast glycolytic) fibers, which rely on rapid glycogenolysis and anaerobic glycolysis",
+            "C": "Cardiac myocytes, which use glycogen as their principal fuel during exercise",
+            "D": "Visceral smooth muscle, which depends on myophosphorylase for tonic contraction"
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "Type I fibers are rich in mitochondria and myoglobin and oxidize fatty acids and blood glucose; they are recruited first for low-intensity work, which McArdle patients tolerate better.",
+            "B": "Sprinting recruits large, high-threshold motor units (size principle) made of type IIx fibers, which have few mitochondria, much glycogen and high glycolytic enzyme activity. They depend most on myophosphorylase.",
+            "C": "PYGM is the skeletal muscle isoform; the heart expresses the brain isoform (PYGB) and is mainly fatty-acid driven. Cardiac involvement is not a feature of McArdle disease.",
+            "D": "Smooth muscle uses a different isoform and is not affected; tonic smooth muscle contraction is sustained by the low-ATP 'latch' state."
+          },
+          "clinicalImplication": "The size principle (Henneman) means small, type I motor units are recruited first and large type II units only for intense effort. That is why McArdle symptoms appear with sprints and heavy lifting rather than with walking.",
+          "clinicalPearl": "Fiber type is set by the motor neuron that innervates it: cross-innervation experiments convert fast fibers to slow ones. Endurance training shifts IIx toward IIa (more oxidative).",
+          "teachingTableIds": [
+            "m2_t3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Myotonic Dystrophy Type 1 with Intestinal Dysmotility and Hypogammaglobulinemia",
+      "shortTitle": "Myotonic Dystrophy & SIBO",
+      "gutFocus": "Carbohydrate Digestion, SGLT1/ORS & MMC Motility",
+      "immuneFocus": "Antibody Structure, Ig Classes & FcRn Recycling",
+      "muscleFocus": "Cl⁻ Channel Excitability, Relaxation & Repeat Expansion",
+      "accentColor": "#1F7A70",
+      "patientTag": "34F • Grip myotonia, bloating, low IgG (480)",
+      "briefSections": [
+        {
+          "id": "absorption",
+          "title": "Absorption",
+          "content": "Dietary starch is cleaved by salivary and pancreatic amylase; brush-border enzymes (lactase, sucrase-isomaltase, maltase) then yield monosaccharides. Glucose and galactose cross the apical membrane through SGLT1, which uses the Na+ gradient made by the basolateral Na+/K+-ATPase; this is why oral rehydration solutions pair glucose with sodium. Unabsorbed carbohydrate reaching colonic bacteria is fermented to hydrogen, the basis of breath testing. Absorption also depends on motility: during fasting, the motilin-driven migrating motor complex sweeps residue and bacteria toward the colon about every 90 minutes, keeping the small bowel nearly sterile."
+        },
+        {
+          "id": "immune",
+          "title": "Immune Responses",
+          "content": "Antibodies are Y-shaped proteins whose Fab arms bind antigen and whose Fc region recruits effectors. IgM appears first and fixes complement well; IgG is the main circulating class, opsonizes, crosses the placenta and lasts about 21 days because the neonatal Fc receptor (FcRn) rescues it from lysosomal breakdown; secretory IgA guards mucosa; IgE arms mast cells. Complement can be triggered by antibody (classical), microbial surfaces (alternative) or mannose-binding lectin, converging on C3 and the membrane attack complex. Long-lived bone marrow plasma cells sustain antibody levels, while memory B cells mount faster, higher-affinity secondary responses."
+        },
+        {
+          "id": "autoimmune",
+          "title": "Autoimmune Disease",
+          "content": "In type II (antibody-mediated) autoimmunity, IgG binds a self antigen on a cell surface. In myasthenia gravis, anti-acetylcholine receptor IgG blocks and internalizes receptors and fixes complement at the end plate. In Graves disease, IgG stimulates the TSH receptor. Because IgG is the culprit, therapies lower or neutralize it: plasmapheresis, IVIG, complement inhibitors and FcRn blockers that speed IgG catabolism."
+        },
+        {
+          "id": "muscle",
+          "title": "Muscle Contraction and Excitability",
+          "content": "Skeletal muscle stability depends on a high resting chloride conductance (about 80 percent of the total), which counters the K+ that builds up in T-tubules during repetitive firing. Loss of this conductance lets the membrane drift to threshold and fire on its own: myotonia, or delayed relaxation. Smooth muscle in the gut relies on Ca2+-calmodulin and myosin light-chain kinase, and cardiac conduction tissue depends on precisely spliced ion channel and structural proteins."
+        },
+        {
+          "id": "myopathy",
+          "title": "Primary Disease of Muscle Cells",
+          "content": "Myotonic dystrophy type 1 (DM1), the most common adult muscular dystrophy, is caused by an autosomal dominant CTG expansion in DMPK. The expanded RNA is toxic: it sequesters the splicing regulator MBNL1, so many tissues revert to fetal splice forms. Features include distal and facial weakness, myotonia, cataracts, cardiac conduction block, insulin resistance, GI dysmotility and low IgG. Repeats grow between generations (anticipation). Other channelopathies include myotonia congenita (CLCN1) and the periodic paralyses (CACNA1S, SCN4A)."
+        }
+      ],
+      "corePrinciples": [
+        "Absorption needs transporters AND motility; stasis lets bacteria take nutrients first.",
+        "FcRn recycling sets IgG's long half-life and is now a target in autoimmune disease.",
+        "Chloride conductance stabilizes the skeletal muscle membrane; losing it causes myotonia.",
+        "Repeat-expansion disorders show anticipation; the parent of origin matters."
+      ],
+      "passage": {
+        "paragraphs": [
+          "A 34-year-old woman presented with difficulty releasing her grip after shaking hands, progressive weakness of the hands and ankles, bilateral ptosis, and 18 months of bloating with loose stools. She had undergone cataract surgery at age 30. Her 2-year-old son had required ventilator support for profound hypotonia at birth.",
+          "Electromyography showed waxing and waning repetitive discharges, and an ECG revealed first-degree AV block (PR 240 ms). Serum IgG was 480 mg/dL (reference 700-1,600) with normal IgA and IgM; vitamin B12 was low and serum folate was elevated, and fasting hyperinsulinemia accompanied normal glucose. A glucose hydrogen breath test was performed (Figure 1).",
+          "Genetic testing confirmed an expanded CTG repeat in the 3' untranslated region of DMPK, and testing was extended to her family (Figure 2). Muscle biopsy showed many internal nuclei and type I fiber atrophy. She was referred for cardiology evaluation and anesthesia planning before an elective cholecystectomy."
+        ],
+        "tableTitle": "Table 1. Laboratory results at presentation",
+        "labs": [
+          {
+            "test": "Serum IgG",
+            "patient": "480 mg/dL",
+            "reference": "700 - 1,600 mg/dL",
+            "flag": "low"
+          },
+          {
+            "test": "Serum IgA / IgM",
+            "patient": "210 / 95 mg/dL",
+            "reference": "70 - 400 / 40 - 230 mg/dL",
+            "flag": "normal"
+          },
+          {
+            "test": "Vitamin B12",
+            "patient": "160 pg/mL",
+            "reference": "200 - 900 pg/mL",
+            "flag": "low"
+          },
+          {
+            "test": "Serum folate",
+            "patient": "26 ng/mL",
+            "reference": "4 - 20 ng/mL",
+            "flag": "high"
+          },
+          {
+            "test": "Fasting glucose / insulin",
+            "patient": "96 mg/dL / 28 microU/mL",
+            "reference": "70 - 99 / 2 - 20",
+            "flag": "normal"
+          },
+          {
+            "test": "Creatine kinase",
+            "patient": "390 U/L",
+            "reference": "< 170 U/L",
+            "flag": "high"
+          },
+          {
+            "test": "ECG PR interval",
+            "patient": "240 ms",
+            "reference": "120 - 200 ms",
+            "flag": "high"
+          }
+        ],
+        "figures": [
+          {
+            "id": "m3_fig1",
+            "label": "Figure 1",
+            "caption": "Glucose hydrogen breath test in the patient and a healthy control. A reference curve from a lactose breath test in lactase deficiency is shown for comparison. The shaded window marks the time before an oral sugar normally reaches the cecum.",
+            "src": "./figures/m3_fig1.png"
+          },
+          {
+            "id": "m3_fig2",
+            "label": "Figure 2",
+            "caption": "DMPK CTG repeat number in three generations of the patient's family, with clinical features. Dotted lines mark approximate repeat ranges.",
+            "src": "./figures/m3_fig2.png"
+          }
+        ]
+      },
+      "passageSynthesis": "A single genetic lesion explains this whole presentation. The expanded DMPK CTG repeat makes toxic CUG RNA that traps MBNL1, so tissues express fetal splice isoforms. In skeletal muscle, chloride channel loss causes myotonia and fiber injury. In gut smooth muscle, weak migrating motor complexes allow bacterial overgrowth, with an early breath hydrogen rise, low B12 and high folate. In the heart, conduction disease prolongs the PR interval. Faster IgG catabolism lowers IgG alone. The repeat expanded across generations, peaking in the congenitally affected son. The same physiology points to safe care: avoid succinylcholine, monitor conduction, treat SIBO, and offer genetic counseling.",
+      "summaryPearls": [
+        "SGLT1 couples glucose to Na+; glucose never normally reaches the colon, so an early breath H2 rise = SIBO.",
+        "Migrating motor complex (motilin, fasting, phase III) is the small bowel's housekeeper.",
+        "SIBO signature: low B12 with high folate.",
+        "FcRn rescues IgG (and albumin) from lysosomes: half-life ~21 days; blockade or IVIG lowers IgG.",
+        "Type II autoimmunity (myasthenia gravis, Graves) responds to IgG-lowering therapy; type IV does not.",
+        "High resting Cl- conductance stabilizes skeletal muscle; its loss causes myotonia (DM1, myotonia congenita).",
+        "DM1: CTG in DMPK 3' UTR, toxic RNA, MBNL1, anticipation, maternal congenital form.",
+        "DM1 care: ECG surveillance for conduction block; avoid succinylcholine and neostigmine; cautious sedation."
+      ],
+      "questions": [
+        {
+          "id": "m3_q1",
+          "moduleId": 3,
+          "number": 1,
+          "stem": "The patient's difficulty releasing her grip is best explained by:",
+          "choices": {
+            "A": "excessive acetylcholine release from motor nerve terminals.",
+            "B": "impaired SERCA-mediated Ca2+ reuptake into the sarcoplasmic reticulum.",
+            "C": "failure of fast inactivation of voltage-gated Na+ channels in the sarcolemma.",
+            "D": "reduced sarcolemmal Cl- conductance, allowing T-tubular K+ accumulation to trigger repetitive action potentials."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "Excess ACh (e.g., cholinesterase inhibitor poisoning) causes fasciculations and depolarizing block, not electrically self-sustaining discharges after voluntary effort stops. The EMG here shows a muscle-membrane problem.",
+            "B": "Slow SR Ca2+ reuptake (Brody disease, SERCA1) causes exercise-induced stiffness that is electrically SILENT. This patient's EMG shows repetitive discharges, so the defect is in membrane excitability.",
+            "C": "Na+ channel inactivation defects (SCN4A) cause paramyotonia congenita and hyperkalemic periodic paralysis. They are a different gene and are not caused by a DMPK repeat.",
+            "D": "MBNL1 sequestration mis-splices CLCN1, cutting chloride conductance. Without the chloride 'clamp,' K+ that accumulates in T-tubules during firing depolarizes the membrane to threshold, and action potentials keep firing after the patient tries to relax: myotonia with waxing and waning ('dive-bomber') EMG discharges."
+          },
+          "clinicalImplication": "Myotonia worsens with cold and improves with repeated contraction (warm-up). Mexiletine, a use-dependent Na+ channel blocker, reduces myotonia by damping repetitive firing; check the ECG first because of conduction disease.",
+          "clinicalPearl": "Percussion myotonia (a sustained dimple after tapping the thenar eminence) is a quick bedside sign of a chloride or sodium channel myotonic disorder.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m3_q2",
+          "moduleId": 3,
+          "number": 2,
+          "stem": "Which molecular mechanism best accounts for the multisystem features of this patient's disease?",
+          "choices": {
+            "A": "Haploinsufficiency of DMPK protein kinase activity in skeletal muscle",
+            "B": "Expanded CUG-repeat mRNA sequestering MBNL1 in nuclear foci, causing reversion to fetal splicing patterns",
+            "C": "An expanded polyglutamine tract in DMPK protein forming toxic aggregates",
+            "D": "Promoter hypermethylation that silences DMPK transcription"
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "Mice lacking DMPK do not reproduce the disease. Because the repeat lies in the 3' UTR, it does not alter the protein sequence, and loss of DMPK protein cannot explain cataracts, insulin resistance and mis-splicing in many tissues.",
+            "B": "The CTG repeat is transcribed into CUG-repeat RNA that forms hairpins, which are retained in the nucleus and trap MBNL1. Dozens of transcripts revert to fetal isoforms: CLCN1 (myotonia), insulin receptor isoform A (insulin resistance), cardiac troponin T and SCN5A (conduction defects), BIN1 (T-tubule defects). This is a toxic RNA gain of function.",
+            "C": "Polyglutamine aggregation comes from CAG repeats in CODING regions (Huntington disease, spinocerebellar ataxias). An untranslated region repeat is never translated into protein.",
+            "D": "Repeat-driven promoter silencing is the mechanism of fragile X syndrome (CGG repeat in the FMR1 5' UTR, with more than 200 repeats leading to methylation), not DM1."
+          },
+          "clinicalImplication": "Understanding toxic RNA has led to antisense oligonucleotide therapies designed to degrade CUG-repeat RNA and free MBNL1; several are in clinical trials.",
+          "clinicalPearl": "Location of the repeat predicts the mechanism: 5' UTR = silencing (fragile X); coding = toxic protein (Huntington); 3' UTR or intron = toxic RNA (DM1, DM2); intron loss of function = Friedreich ataxia (GAA, frataxin).",
+          "teachingTableIds": [
+            "m3_t1"
+          ]
+        },
+        {
+          "id": "m3_q3",
+          "moduleId": 3,
+          "number": 3,
+          "stem": "Figure 2 shows the son's disease to be more severe and earlier in onset than his mother's. This is best explained by:",
+          "choices": {
+            "A": "meiotic instability of the CTG repeat, with large expansions during maternal transmission causing anticipation.",
+            "B": "genomic imprinting that silences the paternally inherited DMPK allele.",
+            "C": "mitochondrial heteroplasmy, with a higher proportion of mutant mtDNA in the son.",
+            "D": "X-linked recessive inheritance from a carrier mother."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Repeats above about 50 are unstable in meiosis and tend to expand. Larger repeats produce more toxic RNA and earlier onset, so successive generations are affected earlier and more severely (anticipation). Expansions over 1,000 repeats that cause congenital DM1 occur almost exclusively through the MOTHER (80 to 750 to 1,600 in Figure 2).",
+            "B": "Imprinting (e.g., Prader-Willi and Angelman syndromes) produces parent-of-origin expression without progressive enlargement of a mutation, and DMPK is not an imprinted gene.",
+            "C": "DM1 is caused by a nuclear gene on chromosome 19, as the DMPK test proves. Mitochondrial disorders show heteroplasmy, not repeat expansion.",
+            "D": "DM1 is autosomal DOMINANT; the patient herself is affected with one expanded allele, and males and females are equally affected."
+          },
+          "clinicalImplication": "Every child of an affected parent has a 50 percent risk of inheriting the expansion. Prenatal diagnosis and preimplantation genetic testing should be offered, and an affected woman must be counseled about the risk of congenital DM1.",
+          "clinicalPearl": "Note the parent-of-origin bias: congenital DM1 = maternal expansion; in Huntington disease, large juvenile-onset expansions come mainly from the FATHER (spermatogenesis).",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m3_q4",
+          "moduleId": 3,
+          "number": 4,
+          "stem": "Which interpretation of Figure 1 is best supported?",
+          "choices": {
+            "A": "Lactase deficiency, because hydrogen rises after carbohydrate ingestion",
+            "B": "Rapid orocecal transit delivering glucose to the colon within 15 minutes",
+            "C": "Small intestinal bacterial overgrowth, because hydrogen rises well before glucose could normally reach the colon",
+            "D": "Exocrine pancreatic insufficiency, because glucose requires amylase for absorption"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "The patient was given glucose, not lactose. Lactase deficiency gives a LATE rise (over 90 minutes) after lactose, as the reference curve shows.",
+            "B": "Glucose is normally absorbed completely in the proximal small bowel by SGLT1 and should never reach the colon. Hydrogen this early, from glucose, means bacteria are present in the small bowel, not that transit is fast; and DM1 dysmotility SLOWS transit.",
+            "C": "Breath hydrogen rose more than 20 ppm above baseline by 30 minutes, inside the window before an oral load reaches the cecum. Bacteria colonizing the proximal small bowel ferment the glucose before SGLT1 can absorb it.",
+            "D": "Glucose is a monosaccharide and needs no digestion; amylase acts on starch."
+          },
+          "clinicalImplication": "Small intestinal smooth muscle involvement in DM1 impairs peristalsis and the migrating motor complex, producing stasis and SIBO. SIBO is treated with targeted antibiotics (e.g., rifaximin) plus correction of the underlying motility problem.",
+          "clinicalPearl": "Breath testing needs fermenting bacteria. About 15 percent of people produce methane instead of hydrogen, so modern panels measure both gases to avoid false negatives.",
+          "teachingTableIds": [
+            "m3_t2"
+          ]
+        },
+        {
+          "id": "m3_q5",
+          "moduleId": 3,
+          "number": 5,
+          "stem": "The combination of low vitamin B12 and elevated serum folate in this patient is most consistent with:",
+          "choices": {
+            "A": "autoantibodies against intrinsic factor causing pernicious anemia.",
+            "B": "resection of the terminal ileum removing cubilin receptors.",
+            "C": "luminal bacteria consuming vitamin B12 while synthesizing folate.",
+            "D": "methotrexate therapy inhibiting dihydrofolate reductase."
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Pernicious anemia lowers B12 but has no mechanism for raising serum folate. Folate often appears high in B12 deficiency (the 'methyl-folate trap'), but the combination with SIBO points to bacteria.",
+            "B": "The patient has had no surgery. Ileal resection would explain low B12 but not high folate.",
+            "C": "In SIBO, bacteria bind and use B12 (and the IF-B12 complex) in the lumen before it reaches the ileum, and many bacteria produce folate, which is absorbed. Low B12 with HIGH folate is a classic SIBO signature.",
+            "D": "Methotrexate causes FUNCTIONAL folate deficiency (megaloblastosis) and is not part of this history."
+          },
+          "clinicalImplication": "SIBO can also cause fat malabsorption (bacteria deconjugate bile acids, impairing micelles), carbohydrate malabsorption and, rarely, D-lactic acidosis with confusion.",
+          "clinicalPearl": "Pattern recognition: low B12 + high folate = bacterial overgrowth; low B12 + low folate = diffuse small-bowel mucosal disease or poor diet.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m3_q6",
+          "moduleId": 3,
+          "number": 6,
+          "stem": "Impaired function of which normal physiologic mechanism most directly allows bacterial overgrowth in this patient?",
+          "choices": {
+            "A": "The fasting migrating motor complex, whose motilin-associated phase III contractions sweep residue and bacteria distally",
+            "B": "Secretion of pepsinogen by gastric chief cells",
+            "C": "CCK-stimulated gallbladder contraction after a fatty meal",
+            "D": "Segmentation contractions that mix chyme with digestive enzymes after meals"
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Between meals, the MMC cycles about every 90 to 120 minutes; its phase III is a burst of strong peristalsis that clears the stomach and small bowel (the 'intestinal housekeeper'). When smooth muscle is impaired, as in DM1, scleroderma or diabetic neuropathy, stasis lets bacteria colonize the small bowel.",
+            "B": "Gastric ACID, not pepsinogen, is the main gastric defense against SIBO; long-term proton-pump inhibitor use is a risk factor.",
+            "C": "Gallbladder contraction delivers bile for fat digestion and is not a main antibacterial clearance mechanism.",
+            "D": "Segmentation is a FED-state mixing pattern that moves chyme back and forth; it does not propel bacteria aborally."
+          },
+          "clinicalImplication": "Motilin agonists such as erythromycin trigger phase III contractions and are used as prokinetics. Erythromycin is used cautiously in DM1 because it can prolong the QT interval.",
+          "clinicalPearl": "Other SIBO defenses: gastric acid, bile, pancreatic enzymes, secretory IgA and the ileocecal valve. Loss of any one (PPIs, ileocecal resection, IgA deficiency) predisposes to SIBO.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m3_q7",
+          "moduleId": 3,
+          "number": 7,
+          "stem": "The patient's isolated low IgG, with normal IgA and IgM, reflects disruption of which normal mechanism?",
+          "choices": {
+            "A": "J-chain-mediated polymerization of antibodies in plasma cells",
+            "B": "Polymeric immunoglobulin receptor transport of antibody across epithelium",
+            "C": "Classical complement activation by antigen-antibody complexes",
+            "D": "FcRn binding of IgG in acidified endosomes, which recycles IgG away from lysosomal degradation"
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "The J chain links IgM pentamers and IgA dimers; it does not affect IgG, which is a monomer.",
+            "B": "pIgR transcytoses dimeric IgA and pentameric IgM to mucosal surfaces, adding secretory component. It does not determine plasma IgG levels.",
+            "C": "Complement consumption lowers C3 and C4, not a single immunoglobulin class.",
+            "D": "Only IgG (and albumin) bind FcRn. At endosomal pH about 6, FcRn binds IgG Fc and returns it to the cell surface, where it is released at pH 7.4. This salvage gives IgG a roughly 21-day half-life, versus about 5 to 6 days for IgA and IgM. Hypercatabolism of IgG in DM1 therefore lowers IgG selectively, with normal synthesis by B cells."
+          },
+          "clinicalImplication": "In DM1, low IgG comes from increased catabolism, not failed production, so vaccine responses are usually preserved and serious infections are uncommon. Immunoglobulin replacement is rarely needed.",
+          "clinicalPearl": "FcRn also mediates transplacental IgG transfer (passive immunity in newborns) and the long half-lives of therapeutic IgG antibodies and albumin.",
+          "teachingTableIds": [
+            "m3_t3"
+          ]
+        },
+        {
+          "id": "m3_q8",
+          "moduleId": 3,
+          "number": 8,
+          "stem": "A drug that blocks FcRn would be most effective in treating which disorder?",
+          "choices": {
+            "A": "Polymyositis",
+            "B": "Generalized myasthenia gravis with anti-acetylcholine receptor antibodies",
+            "C": "Type 1 diabetes mellitus",
+            "D": "Allergic contact dermatitis to nickel"
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "Polymyositis is a CD8+ T-cell mediated (type IV) myopathy; lowering IgG would not remove its effector cells.",
+            "B": "Myasthenia gravis is a type II disease caused by pathogenic IgG against the AChR. FcRn blockers (efgartigimod, rozanolixizumab) mimic the patient's hypercatabolic state, lowering total IgG, including the autoantibodies, by roughly 60 to 75 percent. That improves strength without affecting IgA, IgM or T cells.",
+            "C": "Type 1 diabetes is mediated by autoreactive T cells destroying beta cells; islet autoantibodies are markers, not effectors.",
+            "D": "Contact dermatitis is a delayed (type IV) T-cell reaction."
+          },
+          "clinicalImplication": "Treatments that lower or neutralize IgG (plasmapheresis, IVIG, FcRn blockade) and complement inhibitors (eculizumab) work in antibody-mediated disease; they work poorly in T-cell mediated disease. Matching the treatment to the effector arm is the key principle.",
+          "clinicalPearl": "IVIG works partly by SATURATING FcRn, which speeds catabolism of the patient's own IgG; FcRn blockers achieve this directly.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m3_q9",
+          "moduleId": 3,
+          "number": 9,
+          "stem": "The patient's ECG finding is most important clinically because it:",
+          "choices": {
+            "A": "reflects His-Purkinje conduction disease that can progress to complete heart block or sudden death.",
+            "B": "indicates hypercalcemia from secondary hyperparathyroidism.",
+            "C": "results from high vagal tone due to athletic conditioning.",
+            "D": "signals a reentrant accessory pathway (Wolff-Parkinson-White syndrome)."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Mis-splicing of cardiac proteins (SCN5A, cardiac troponin T) and fibrosis of the conduction system prolong PR and QRS. Progressive AV and infranodal block and ventricular arrhythmias are the leading causes of sudden death in DM1, and many patients need pacemakers or defibrillators.",
+            "B": "Hypercalcemia SHORTENS the QT interval and does not typically cause AV block; nothing in the passage suggests it.",
+            "C": "Athletic heart may produce first-degree AV block, but this patient has weakness and a known conduction-prone disease; dismissing it as benign would be dangerous.",
+            "D": "WPW produces a SHORT PR interval with a delta wave, the opposite of this patient's long PR."
+          },
+          "clinicalImplication": "All DM1 patients need at least yearly ECGs, with electrophysiology studies or Holter monitoring for PR over 240 ms or QRS over 120 ms; prophylactic pacing improves survival.",
+          "clinicalPearl": "Anesthesia, sedatives and opioids are especially risky in DM1 because of respiratory muscle weakness and central hypoventilation; plan carefully for any surgery.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m3_q10",
+          "moduleId": 3,
+          "number": 10,
+          "stem": "If this patient requires general anesthesia, which neuromuscular agent poses a particular risk of a severe myotonic reaction?",
+          "choices": {
+            "A": "Rocuronium, a non-depolarizing nicotinic antagonist",
+            "B": "Sugammadex, which encapsulates rocuronium for reversal",
+            "C": "Succinylcholine, a depolarizing agent that produces sustained end-plate depolarization",
+            "D": "Topical lidocaine for venous cannulation"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Non-depolarizing agents compete with ACh without depolarizing the membrane. They do not trigger myotonia, although dosing is cautious because of weakness.",
+            "B": "Sugammadex binds rocuronium directly and avoids cholinesterase inhibitors (such as neostigmine), which can provoke myotonia; it is a preferred reversal approach in DM1.",
+            "C": "Succinylcholine acts like persistent ACh, depolarizing the motor end plate. In a hyperexcitable myotonic membrane, this can trigger a generalized myotonic contracture (including jaw and chest wall) that makes intubation and ventilation impossible and that non-depolarizing agents cannot reverse.",
+            "D": "Local anesthetics BLOCK Na+ channels and, if anything, reduce excitability; mexiletine, a related drug, is used to treat myotonia."
+          },
+          "clinicalImplication": "Succinylcholine is also dangerous in denervation, burns, crush injury and dystrophinopathies (life-threatening hyperkalemia from up-regulated extrajunctional receptors), and it can trigger malignant hyperthermia in RyR1 variants.",
+          "clinicalPearl": "Remember that succinylcholine has two phases: Phase I (depolarizing) is potentiated by cholinesterase inhibitors; Phase II (desensitizing) behaves like non-depolarizing block.",
+          "teachingTableIds": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Graves Disease with Thyrotoxic Hypokalemic Periodic Paralysis",
+      "shortTitle": "Graves & Periodic Paralysis",
+      "gutFocus": "Fluid/Na⁺/K⁺ Balance (SGLT1, NHE3, ENaC, BK) & Transit",
+      "immuneFocus": "B-Cell Activation & Type II Stimulating Autoantibodies",
+      "muscleFocus": "Resting Membrane Potential, Nernst & Na⁺/K⁺-ATPase",
+      "accentColor": "#2D5B88",
+      "patientTag": "26M • Post-carb acute paralysis, K⁺ 1.9, Free T4 4.1",
+      "briefSections": [
+        {
+          "id": "absorption",
+          "title": "Absorption",
+          "content": "The small intestine absorbs about 8 liters of fluid daily; the colon reclaims most of the rest. Na+ enters enterocytes by Na+-glucose cotransport (SGLT1), Na+/H+ exchange (NHE3) and, in the distal colon, aldosterone-regulated ENaC channels; water follows osmotically. K+ is absorbed passively in the small bowel but SECRETED by the colon through apical BK channels, which aldosterone enhances. Transit time matters: hyperthyroidism speeds motility, shortening contact time and producing frequent stools and mild fat malabsorption. Oral rehydration solutions exploit SGLT1: glucose-coupled Na+ uptake pulls water in even when secretory pathways are active."
+        },
+        {
+          "id": "immune",
+          "title": "Immune Responses",
+          "content": "Naive B cells recognize antigen through surface IgM and IgD, then receive help from follicular CD4+ T cells (CD40L-CD40 and IL-21). In germinal centers they undergo class switching (AID-dependent) and somatic hypermutation; selection for the best binders produces affinity maturation and long-lived plasma cells. Antibodies act by neutralizing, opsonizing, activating complement and, at receptors, by blocking or stimulating signaling. Checkpoints such as CTLA-4 and PD-1 normally restrain self-reactive cells, which is why cancer checkpoint-inhibitor drugs can trigger thyroiditis and myositis."
+        },
+        {
+          "id": "autoimmune",
+          "title": "Autoimmune Disease",
+          "content": "The thyroid is the most common target of organ-specific autoimmunity. In Graves disease, IgG autoantibodies (TRAb) STIMULATE the TSH receptor, causing hyperthyroidism, goiter, and orbitopathy, a non-cytotoxic type II reaction. In Hashimoto thyroiditis, anti-TPO antibodies and cytotoxic T cells destroy the gland, causing hypothyroidism. Susceptibility involves HLA-DR3, CTLA-4 and PTPN22 variants, and both diseases cluster with type 1 diabetes, pernicious anemia, celiac disease and myasthenia gravis."
+        },
+        {
+          "id": "muscle",
+          "title": "Muscle Contraction and Membrane Potential",
+          "content": "Excitability depends on a resting potential near -90 mV, set chiefly by K+ efflux through inward rectifier (Kir) channels and maintained by the Na+/K+-ATPase (3 Na+ out, 2 K+ in). Insulin, beta2-adrenergic stimulation and thyroid hormone all increase pump activity, driving K+ into cells. Sustained depolarization, rather than hyperpolarization, paradoxically silences muscle by inactivating voltage-gated Na+ channels, so no action potential can fire and no Ca2+ is released for contraction."
+        },
+        {
+          "id": "myopathy",
+          "title": "Primary Disease of Muscle Cells",
+          "content": "The periodic paralyses are skeletal muscle channelopathies that cause episodes of flaccid weakness with normal sensation. Familial hypokalemic periodic paralysis (CACNA1S or SCN4A, autosomal dominant) involves a leaky 'gating pore' current. Thyrotoxic periodic paralysis is the acquired counterpart, linked to KCNJ18 (Kir2.6) variants, most common in young East Asian men. Hyperkalemic periodic paralysis results from SCN4A gain-of-function variants. Hyperthyroidism also causes a chronic proximal thyrotoxic myopathy. Respiratory muscles are usually spared, but arrhythmia during an attack can be fatal."
+        }
+      ],
+      "corePrinciples": [
+        "Serum K+ reflects distribution as well as total body content; ask whether it is shift or loss.",
+        "Antibodies can stimulate a receptor (Graves) as well as block or destroy it.",
+        "Resting potential depends on K+; prolonged depolarization inactivates Na+ channels and silences muscle.",
+        "Treat the trigger: insulin, catecholamines and thyroid hormone all drive K+ into cells."
+      ],
+      "passage": {
+        "paragraphs": [
+          "A 26-year-old man woke at 3 a.m., after an evening of weight training followed by a large rice-and-noodle dinner, unable to stand. Over two months he had lost 6 kg and noted tremor, palpitations and four to five loose stools daily. Examination showed a diffuse goiter, heart rate of 124/min, and symmetric flaccid weakness of the proximal limbs with diminished reflexes and normal sensation.",
+          "Serum K+ was 1.9 mEq/L with normal acid-base status, and the ECG showed prominent U waves. TSH was suppressed, free T4 was high, and TSH-receptor antibodies were positive (Table 1). A spot urine study was obtained (Figure 2).",
+          "He was treated with small doses of KCl and a nonselective beta-blocker (Figure 1), then started on methimazole. He regained full strength within eight hours and had no further attacks once euthyroid. Experimental studies of muscle from similar patients show that, during hypokalemia, many fibers paradoxically depolarize rather than hyperpolarize."
+        ],
+        "tableTitle": "Table 1. Laboratory results at presentation",
+        "labs": [
+          {
+            "test": "Serum K+",
+            "patient": "1.9 mEq/L",
+            "reference": "3.5 - 5.0 mEq/L",
+            "flag": "low"
+          },
+          {
+            "test": "Arterial pH / HCO3-",
+            "patient": "7.41 / 25 mEq/L",
+            "reference": "7.35 - 7.45 / 22 - 28",
+            "flag": "normal"
+          },
+          {
+            "test": "Serum phosphate",
+            "patient": "1.8 mg/dL",
+            "reference": "2.5 - 4.5 mg/dL",
+            "flag": "low"
+          },
+          {
+            "test": "TSH",
+            "patient": "< 0.01 mU/L",
+            "reference": "0.4 - 4.0 mU/L",
+            "flag": "low"
+          },
+          {
+            "test": "Free T4",
+            "patient": "4.1 ng/dL",
+            "reference": "0.8 - 1.8 ng/dL",
+            "flag": "high"
+          },
+          {
+            "test": "TSH-receptor antibody (TRAb)",
+            "patient": "18 IU/L",
+            "reference": "< 1.75 IU/L",
+            "flag": "high"
+          },
+          {
+            "test": "Creatine kinase",
+            "patient": "140 U/L",
+            "reference": "< 200 U/L",
+            "flag": "normal"
+          },
+          {
+            "test": "Glucose (on arrival)",
+            "patient": "168 mg/dL",
+            "reference": "70 - 140 mg/dL (fed)",
+            "flag": "high"
+          }
+        ],
+        "figures": [
+          {
+            "id": "m4_fig1",
+            "label": "Figure 1",
+            "caption": "Serum K+ (left axis) and hip flexor strength (right axis, Medical Research Council grade 0-5) after arrival. The shaded interval marks treatment with oral and intravenous KCl (30 mEq total) plus propranolol.",
+            "src": "./figures/m4_fig1.png"
+          },
+          {
+            "id": "m4_fig2",
+            "label": "Figure 2",
+            "caption": "Spot urine K+/creatinine ratio in the patient at presentation compared with typical values in other causes of hypokalemia. The dashed line marks the diagnostic threshold.",
+            "src": "./figures/m4_fig2.png"
+          }
+        ]
+      },
+      "passageSynthesis": "An autoimmune process, stimulating IgG against the TSH receptor, created a hyperthyroid state that re-tuned skeletal muscle K+ handling by up-regulating Na+/K+-ATPase and beta-adrenergic receptors. A carbohydrate meal (insulin) and catecholamines after exercise then pushed K+ into muscle while reduced Kir efflux trapped it there. The fibers depolarized, their Na+ channels inactivated, and the patient woke up paralyzed. The kidney conserved K+ (low urine ratio), and the rapid rebound after a small dose proved the K+ had shifted rather than been lost. The same hormone sped intestinal transit, causing hyperdefecation, and low K+ prolonged cardiac repolarization (U waves). Treat with small K+ doses, nonselective beta blockade, and definitive control of the thyroid.",
+      "summaryPearls": [
+        "Colon secretes K+ (BK channels, aldosterone); small bowel absorbs it passively.",
+        "Hyperthyroidism speeds GI transit: hyperdefecation, mild steatorrhea, weight loss.",
+        "Graves = stimulating TRAb (type II, non-cytotoxic); Hashimoto = destructive anti-TPO / T cells.",
+        "K+ moves INTO cells with insulin, beta2 agonists, thyroid hormone and alkalosis.",
+        "Urine K+/creatinine < 2.5 = extrarenal loss or shift; > 2.5 = renal loss.",
+        "Shift hypokalemia: give small K+ doses and monitor for rebound hyperkalemia.",
+        "Depolarization block inactivates Na+ channels: the basis of periodic paralysis and succinylcholine.",
+        "Hypokalemia ECG: flat T, ST depression, U waves, long QU; torsades risk; check Mg2+."
+      ],
+      "questions": [
+        {
+          "id": "m4_q1",
+          "moduleId": 4,
+          "number": 1,
+          "stem": "Which immunologic mechanism best explains this patient's thyroid disease?",
+          "choices": {
+            "A": "Anti-thyroid peroxidase antibodies and CD8+ T cells destroying thyroid follicles",
+            "B": "IgG autoantibodies that bind the TSH receptor and activate Gs-coupled cAMP signaling",
+            "C": "Immune complexes deposited in thyroid capillaries, activating complement",
+            "D": "Th1-driven granulomatous inflammation after a viral infection"
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "This describes Hashimoto thyroiditis, which DESTROYS the gland and leads to hypothyroidism (high TSH), the opposite of this patient's suppressed TSH and high free T4.",
+            "B": "TRAb (thyroid-stimulating immunoglobulin) mimics TSH at its G protein-coupled receptor, raising cAMP and driving iodide uptake, hormone synthesis and follicular growth (diffuse goiter). This is a non-cytotoxic, receptor-stimulating type II hypersensitivity, and it continues regardless of pituitary feedback.",
+            "C": "Immune complex (type III) injury is not the mechanism of any common thyroid disease.",
+            "D": "Subacute granulomatous (de Quervain) thyroiditis follows viral infection and causes a PAINFUL gland with transient hormone leak and LOW radioiodine uptake, and TRAb is negative."
+          },
+          "clinicalImplication": "TRAb is IgG, so it crosses the placenta. Pregnant women with Graves disease (even after thyroidectomy) can cause transient neonatal hyperthyroidism, so TRAb is measured in pregnancy.",
+          "clinicalPearl": "Radioactive iodine uptake separates causes of thyrotoxicosis: diffuse high uptake = Graves; patchy = toxic multinodular goiter; low uptake = thyroiditis or exogenous hormone.",
+          "teachingTableIds": [
+            "m4_t1"
+          ]
+        },
+        {
+          "id": "m4_q2",
+          "moduleId": 4,
+          "number": 2,
+          "stem": "The patient's severe hypokalemia is best attributed to:",
+          "choices": {
+            "A": "gastrointestinal K+ losses from hyperthyroid diarrhea.",
+            "B": "renal K+ wasting caused by aldosterone excess.",
+            "C": "inadequate dietary K+ intake during weight loss.",
+            "D": "an acute shift of K+ into skeletal muscle through increased Na+/K+-ATPase activity."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "Four to five loose stools daily cannot remove enough K+ overnight to drop serum K+ to 1.9 mEq/L, and the rapid rebound after a small dose (Figure 1) shows total body K+ was not depleted.",
+            "B": "Renal wasting gives a HIGH urine K+/creatinine ratio (Figure 2 comparison bars); the patient's ratio of 0.9 shows the kidney is conserving K+.",
+            "C": "Poor intake alone causes slow, mild hypokalemia, and the kidney can reduce K+ excretion only to about 15 mEq/day; it cannot explain an abrupt nocturnal attack.",
+            "D": "Thyroid hormone up-regulates Na+/K+-ATPase and beta-adrenergic receptors in muscle. The triggers (a carbohydrate meal raising insulin, catecholamines, and rest after exercise) then drive K+ into cells. With reduced Kir-mediated K+ efflux (KCNJ18 variants), K+ is trapped inside, and serum K+ falls within hours."
+          },
+          "clinicalImplication": "Shift hypokalemia carries a lower total body deficit than loss hypokalemia: 30 mEq corrected this patient, whereas renal or GI loss severe enough to produce K+ 1.9 usually needs hundreds of mEq.",
+          "clinicalPearl": "Hypophosphatemia (1.8 mg/dL) and mild hyperglycemia accompany the attack because insulin drives phosphate into cells along with K+, a supporting clue for a shift.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m4_q3",
+          "moduleId": 4,
+          "number": 3,
+          "stem": "Taken together, Figures 1 and 2 best support which conclusion?",
+          "choices": {
+            "A": "Low urinary K+ excretion and rapid rebound after a small K+ dose indicate transcellular shift rather than K+ loss.",
+            "B": "A urinary ratio below threshold confirms that gastrointestinal loss caused the hypokalemia.",
+            "C": "The patient's kidneys are wasting K+, so larger and continued K+ replacement is needed.",
+            "D": "Strength recovered before serum K+ rose, so hypokalemia was not responsible for the weakness."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "A urine K+/creatinine ratio of 0.9 (below 2.5) excludes renal wasting. Low urine K+ alone cannot separate GI loss from shift, but Figure 1 settles it: K+ rose from 1.9 to 5.4 mEq/L after only 30 mEq, which is possible only if the 'missing' K+ was inside cells and came back out.",
+            "B": "A low ratio is seen in both GI loss and shift, so Figure 2 ALONE cannot confirm GI loss, and the rebound in Figure 1 argues against a true deficit.",
+            "C": "The ratio is below the renal-loss threshold, the opposite of wasting, and continued replacement would worsen the rebound hyperkalemia.",
+            "D": "In Figure 1, strength rises along with serum K+ (MRC 1 at K+ 1.9 to MRC 4.5 at K+ 4.6), consistent with K+-dependent weakness."
+          },
+          "clinicalImplication": "Always pair a urine K+ index (spot ratio or 24-hour excretion) with the clinical tempo and acid-base status. Hypokalemia with normal acid-base status, low urine K+ and a sudden onset points to a shift (periodic paralysis, insulin, beta2 agonists).",
+          "clinicalPearl": "Metabolic acidosis with hypokalemia suggests diarrhea or renal tubular acidosis; metabolic alkalosis suggests vomiting, diuretics or mineralocorticoid excess.",
+          "teachingTableIds": [
+            "m4_t2"
+          ]
+        },
+        {
+          "id": "m4_q4",
+          "moduleId": 4,
+          "number": 4,
+          "stem": "Given the experimental observation in the passage, which mechanism best explains why the patient's muscle fibers could not contract?",
+          "choices": {
+            "A": "Failure of acetylcholine release from motor nerve terminals",
+            "B": "Depletion of Ca2+ stores in the sarcoplasmic reticulum",
+            "C": "Sustained membrane depolarization that inactivates voltage-gated Na+ channels, making the fibers inexcitable",
+            "D": "Hyperpolarization that increases the end-plate potential needed to reach threshold"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Reflexes are diminished but sensation is normal; the defect lies in the muscle membrane, not in presynaptic release. Lambert-Eaton syndrome (anti-VGCC antibodies) is the classic release disorder.",
+            "B": "SR Ca2+ stores are intact; the fibers simply never generate the action potential that would trigger release.",
+            "C": "When outward Kir current is too small, low extracellular K+ shifts fibers into a stable DEPOLARIZED state (about -55 to -60 mV). Prolonged depolarization closes the Na+ channel inactivation gates, so no action potential can fire and the fibers become electrically silent and flaccid.",
+            "D": "Hyperpolarization is what the Nernst equation predicts for normal muscle, but the passage specifically reports paradoxical depolarization in these patients."
+          },
+          "clinicalImplication": "The same principle, depolarization block, explains how succinylcholine paralyzes and why severe HYPERkalemia also causes weakness: excitable cells need a negative resting potential to reset their Na+ channels.",
+          "clinicalPearl": "Cardiac and smooth muscle are less affected because of different channel sets, but hypokalemia still predisposes to arrhythmia (see Question 8).",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m4_q5",
+          "moduleId": 4,
+          "number": 5,
+          "stem": "The attack began after a large carbohydrate meal. Which hormonal effect most directly links the meal to the fall in serum K+?",
+          "choices": {
+            "A": "Insulin stimulating Na+/K+-ATPase activity and its translocation to the muscle membrane",
+            "B": "Glucagon increasing renal K+ secretion in the collecting duct",
+            "C": "Aldosterone increasing colonic K+ secretion",
+            "D": "Epinephrine acting on alpha-adrenergic receptors to move K+ into cells"
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Carbohydrate raises insulin, which acts through PI3K-Akt signaling to increase Na+/K+-ATPase activity and insert pumps into the sarcolemma (as it does GLUT4), driving K+ into muscle and liver. This is why insulin plus glucose is used to lower K+ in hyperkalemia.",
+            "B": "Glucagon has little effect on K+ handling, and urine K+ excretion here is low.",
+            "C": "Aldosterone acts over hours to days, increases URINARY and colonic K+ loss, and would raise the urine K+ ratio.",
+            "D": "Catecholamines move K+ into cells through BETA2 receptors; alpha-adrenergic stimulation tends to move K+ OUT of cells."
+          },
+          "clinicalImplication": "Patients with thyrotoxic periodic paralysis are counseled to avoid large carbohydrate loads, alcohol and strenuous exercise followed by rest until they are euthyroid. Glucose-containing IV fluids can worsen an attack.",
+          "clinicalPearl": "The same physics explains refeeding syndrome: insulin released after carbohydrate refeeding drives K+, phosphate and Mg2+ into cells, sometimes dangerously.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m4_q6",
+          "moduleId": 4,
+          "number": 6,
+          "stem": "Why was a nonselective beta-blocker such as propranolol chosen for this patient?",
+          "choices": {
+            "A": "A beta1-selective blocker would be equally effective at preventing K+ shifts.",
+            "B": "Blocking beta2 receptors reduces catecholamine-stimulated Na+/K+-ATPase activity, and propranolol also slows peripheral T4-to-T3 conversion.",
+            "C": "Propranolol increases renal K+ excretion.",
+            "D": "Propranolol blocks thyroid peroxidase, stopping hormone synthesis."
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "The K+ shift is driven by beta2-adrenergic signaling in muscle; beta1-selective agents (metoprolol, atenolol) control heart rate but do less to stop the shift.",
+            "B": "Beta2 stimulation raises cAMP and pump activity. Nonselective blockade blunts this, helping prevent recurrent paralysis and rebound, controls adrenergic symptoms (tachycardia, tremor), and at high doses slightly reduces deiodinase-mediated T4-to-T3 conversion.",
+            "C": "Propranolol does the opposite: beta blockade shifts K+ OUT of cells and does not increase excretion.",
+            "D": "Thionamides (methimazole, propylthiouracil) block thyroid peroxidase; propranolol does not affect hormone synthesis."
+          },
+          "clinicalImplication": "Definitive prevention requires restoring euthyroidism with methimazole, radioactive iodine or thyroidectomy; attacks stop once thyroid function is normal.",
+          "clinicalPearl": "Beta-blockers are avoided or used carefully in asthma; the beta2 blockade that helps this patient's K+ balance can cause bronchospasm.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m4_q7",
+          "moduleId": 4,
+          "number": 7,
+          "stem": "According to Figure 1, which lesson is most important for managing this patient's hypokalemia?",
+          "choices": {
+            "A": "Large doses of K+ (over 100 mEq) are needed because the total body K+ deficit is severe.",
+            "B": "Serum K+ should be expected to remain low for several days despite treatment.",
+            "C": "Weakness persists after serum K+ is corrected, indicating structural muscle damage.",
+            "D": "Only small doses of K+ should be given, with frequent monitoring, because K+ returns from cells as the shift reverses."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "Only 30 mEq raised K+ above normal; the deficit is a shift, not depletion. Large doses would risk dangerous hyperkalemia.",
+            "B": "K+ normalized within about 6 to 8 hours.",
+            "C": "Strength returned to grade 5 as K+ normalized, and CK was normal, so there is no structural muscle damage.",
+            "D": "As insulin and catecholamine effects wane and beta blockade takes effect, intracellular K+ moves back out, which caused the overshoot to 5.4 mEq/L at 12 hours. In shift disorders, supplementation is limited (often 10 mEq/hour or less) with K+ checks every 1 to 2 hours."
+          },
+          "clinicalImplication": "Rebound hyperkalemia occurs in up to 40 percent of patients with periodic paralysis given generous K+. It can cause peaked T waves and arrhythmia, so monitoring continues after strength returns.",
+          "clinicalPearl": "Contrast diabetic ketoacidosis: serum K+ may be normal or high despite a large TOTAL body deficit, because acidosis and insulin lack shift K+ out of cells; insulin therapy then unmasks the depletion.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m4_q8",
+          "moduleId": 4,
+          "number": 8,
+          "stem": "The U waves on the patient's ECG reflect which electrophysiologic consequence of hypokalemia?",
+          "choices": {
+            "A": "Accelerated ventricular repolarization that shortens the QT interval",
+            "B": "Increased conduction velocity through the AV node",
+            "C": "Delayed and prolonged ventricular repolarization, raising the risk of torsades de pointes",
+            "D": "Hyperpolarization of pacemaker cells that causes asystole"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Hypokalemia REDUCES the K+ currents (IKr and IK1) that repolarize myocytes, so repolarization is slower, not faster. A short QT suggests hypercalcemia or hyperkalemia.",
+            "B": "Hypokalemia does not meaningfully speed AV conduction; tachycardia here reflects thyrotoxicosis.",
+            "C": "Lower K+ conductance prolongs phase 3 repolarization, flattens T waves, depresses the ST segment and creates U waves (prolonged repolarization of Purkinje or mid-myocardial cells). The long QU interval and early afterdepolarizations can trigger torsades de pointes or ventricular fibrillation, especially with digoxin or QT-prolonging drugs.",
+            "D": "Severe HYPERkalemia, not hypokalemia, leads to sine waves, bradycardia and asystole."
+          },
+          "clinicalImplication": "Hypokalemia and thyrotoxicosis together raise the risk of atrial fibrillation and ventricular arrhythmias; continuous cardiac monitoring is standard until K+ normalizes.",
+          "clinicalPearl": "Check magnesium in every hypokalemic patient: low Mg2+ removes the block on ROMK channels, causing ongoing renal K+ loss and making hypokalemia refractory.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m4_q9",
+          "moduleId": 4,
+          "number": 9,
+          "stem": "Which mechanism best explains the patient's frequent loose stools?",
+          "choices": {
+            "A": "Enterotoxin-stimulated chloride secretion through CFTR",
+            "B": "Accelerated intestinal transit that shortens contact time for absorption",
+            "C": "Bile acid malabsorption from terminal ileal disease",
+            "D": "Lactase deficiency causing osmotic diarrhea"
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "Secretory diarrhea from a toxin (cholera, ETEC) is large-volume, continues with fasting and is acute; nothing suggests infection.",
+            "B": "Thyroid hormone increases sympathetic sensitivity and gut smooth muscle contractility, speeding small-bowel and colonic transit. Less contact time reduces Na+, water and fat absorption, causing hyperdefecation and sometimes mild steatorrhea. Hyperphagia adds a larger nutrient load.",
+            "C": "Bile acid diarrhea requires ileal disease or resection, which this patient does not have.",
+            "D": "Lactase deficiency is linked to dairy intake and would not explain weight loss with tremor and tachycardia."
+          },
+          "clinicalImplication": "Hypothyroidism has the opposite effect: slow transit, constipation and, in severe cases, ileus. Altered bowel habit is a useful bedside clue to thyroid status.",
+          "clinicalPearl": "Rapid transit can reduce absorption of oral drugs, including methimazole and levothyroxine, and contributes to weight loss despite increased appetite.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m4_q10",
+          "moduleId": 4,
+          "number": 10,
+          "stem": "Which feature best distinguishes this patient's thyrotoxic periodic paralysis from familial hypokalemic periodic paralysis?",
+          "choices": {
+            "A": "Attacks stop permanently once the patient becomes euthyroid.",
+            "B": "Serum K+ is low during attacks.",
+            "C": "Attacks are triggered by carbohydrate meals or rest after exercise.",
+            "D": "Sensation is normal during attacks."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Thyrotoxic periodic paralysis requires the hyperthyroid state to up-regulate pumps; it disappears once thyroid function normalizes. Familial HypoPP (CACNA1S or SCN4A, autosomal dominant, onset in adolescence, normal thyroid function) persists for life and is treated with carbonic anhydrase inhibitors such as acetazolamide.",
+            "B": "Both disorders cause hypokalemia during attacks, by transcellular shift.",
+            "C": "Both share the same triggers (carbohydrate load, rest after exertion, stress), which act through insulin and catecholamines.",
+            "D": "Both are primary muscle membrane disorders that spare sensory nerves."
+          },
+          "clinicalImplication": "Every patient presenting with a first hypokalemic paralytic attack, especially a young man, needs thyroid function tests: thyrotoxicosis may be subtle, and treating it cures the paralysis.",
+          "clinicalPearl": "Andersen-Tawil syndrome (KCNJ2, Kir2.1) combines periodic paralysis, long QT with ventricular arrhythmias and dysmorphic features, the 'triad' version of a Kir channel disease.",
+          "teachingTableIds": [
+            "m4_t3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Statin-Associated Anti-HMGCR Immune-Mediated Necrotizing Myopathy",
+      "shortTitle": "Anti-HMGCR Statin Myopathy",
+      "gutFocus": "Cholesterol Transport (NPC1L1, MTP, Chylomicrons) & Drugs",
+      "immuneFocus": "Autoantibody-Mediated Necrosis, Complement & Macrophages",
+      "muscleFocus": "Sarcolemmal Injury, Satellite Cell Repair & Myoglobinuria",
+      "accentColor": "#6C4A8E",
+      "patientTag": "64M • Persistent proximal weakness & CK 9,800 off statin",
+      "briefSections": [
+        {
+          "id": "absorption",
+          "title": "Absorption",
+          "content": "Cholesterol comes from diet and, in larger amounts, from bile. Solubilized in bile salt micelles, it enters enterocytes through the brush-border transporter NPC1L1, while ABCG5/G8 pumps plant sterols and excess cholesterol back into the lumen. Inside the cell, ACAT2 esterifies cholesterol, and microsomal triglyceride transfer protein (MTP) loads lipids onto apoB-48 to form chylomicrons, which enter lacteals. About half of luminal cholesterol is absorbed. Drugs exploit each step: ezetimibe blocks NPC1L1, bile acid sequestrants interrupt enterohepatic recycling, and orlistat inhibits pancreatic lipase. Fat-soluble vitamins ride the same micelles, so sequestrants and orlistat can cause deficiencies of vitamins A, D, E and K."
+        },
+        {
+          "id": "immune",
+          "title": "Immune Responses",
+          "content": "Complement links antibodies to tissue injury. In the classical pathway, C1q binds clustered IgG or IgM Fc regions, activating C1r and C1s, which build the C3 convertase (C4b2a). C3b opsonizes targets, C3a and C5a recruit phagocytes, and C5b initiates the membrane attack complex (C5b-9), a pore that lets ions and water flood the cell. Host cells limit damage with regulators such as CD55 (decay-accelerating factor) and CD59, which blocks pore assembly. Macrophages then clear the debris. Deficiencies illustrate the pathway: loss of C3 causes recurrent pyogenic infections, loss of C5-C9 causes Neisseria infections, and loss of CD59 (PNH) causes hemolysis."
+        },
+        {
+          "id": "autoimmune",
+          "title": "Autoimmune Disease",
+          "content": "Drugs can break self-tolerance by altering or increasing self antigens. Hydralazine and procainamide cause drug-induced lupus, and checkpoint inhibitors unleash autoreactive T cells. Statins inhibit HMG-CoA reductase (HMGCR), which feedback-induces more HMGCR protein; in HLA-DRB1*11:01 carriers, this excess self antigen can trigger T-cell-dependent, class-switched anti-HMGCR IgG. Unlike most drug reactions, this autoimmunity can persist after the drug is stopped."
+        },
+        {
+          "id": "muscle",
+          "title": "Muscle Contraction, Injury and Repair",
+          "content": "Contraction requires tightly controlled cytosolic Ca2+. When the sarcolemma is breached, Ca2+ influx activates calpain proteases and phospholipases, overloads mitochondria and causes segmental hypercontraction and necrosis. Muscle repairs through satellite cells, Pax7-positive stem cells under the basal lamina, which proliferate, differentiate into myoblasts and fuse to form regenerating fibers with central nuclei and fetal myosin. Because muscle is rich in AST and ALT, myositis raises these enzymes; a normal GGT shows the source is muscle rather than liver."
+        },
+        {
+          "id": "myopathy",
+          "title": "Primary Disease of Muscle Cells",
+          "content": "Idiopathic inflammatory myopathies are classified by pathology and autoantibody: dermatomyositis (perifascicular complement microangiopathy; anti-Mi-2, anti-TIF1-gamma with cancer), antisynthetase syndrome (anti-Jo-1, lung disease), inclusion body myositis (finger flexor and quadriceps weakness, rimmed vacuoles, steroid-resistant) and immune-mediated necrotizing myopathy (anti-SRP or anti-HMGCR, necrosis with few lymphocytes). Toxic myopathies come from statins, glucocorticoids, colchicine and alcohol."
+        }
+      ],
+      "corePrinciples": [
+        "Cholesterol balance = absorption (NPC1L1) + synthesis (HMGCR) + clearance (LDL receptor).",
+        "Complement turns an antibody into a membrane pore: C1q -> C3 -> C5b-9.",
+        "Ca2+ influx through a damaged sarcolemma triggers necrosis; satellite cells rebuild the fiber.",
+        "A myopathy that worsens AFTER the drug is stopped is immune, not toxic."
+      ],
+      "passage": {
+        "paragraphs": [
+          "A 64-year-old man taking atorvastatin 80 mg daily for three years after a myocardial infarction developed four months of progressive difficulty rising from chairs, lifting his arms overhead and swallowing solid food. He had symmetric proximal weakness without rash, and sensation was normal. He took no drugs that inhibit statin metabolism. Serum CK was 9,800 U/L, and aminotransferases were elevated with normal GGT (Table 1). The statin was stopped (Figure 1).",
+          "Anti-HMGCR IgG was strongly positive, and HLA typing revealed DRB1*11:01. Thigh muscle biopsy showed scattered necrotic fibers invaded by macrophages, basophilic regenerating fibers with central nuclei, sparse lymphocytes, and C5b-9 deposits on the sarcolemma of non-necrotic fibers.",
+          "Prednisone and intravenous immunoglobulin were started. Because his cardiovascular risk remained high, lipid therapy was rebuilt without statins (Figure 2). Swallowing evaluation showed impaired pharyngeal clearance with risk of aspiration. By month 8 his strength had largely recovered."
+        ],
+        "tableTitle": "Table 1. Laboratory results at presentation",
+        "labs": [
+          {
+            "test": "Creatine kinase",
+            "patient": "9,800 U/L",
+            "reference": "< 200 U/L",
+            "flag": "high"
+          },
+          {
+            "test": "AST / ALT",
+            "patient": "310 / 245 U/L",
+            "reference": "< 40 / < 40 U/L",
+            "flag": "high"
+          },
+          {
+            "test": "GGT / total bilirubin",
+            "patient": "28 U/L / 0.6 mg/dL",
+            "reference": "< 60 U/L / < 1.2 mg/dL",
+            "flag": "normal"
+          },
+          {
+            "test": "Aldolase",
+            "patient": "38 U/L",
+            "reference": "< 8 U/L",
+            "flag": "high"
+          },
+          {
+            "test": "TSH",
+            "patient": "2.1 mU/L",
+            "reference": "0.4 - 4.0 mU/L",
+            "flag": "normal"
+          },
+          {
+            "test": "Anti-HMGCR IgG",
+            "patient": "> 200 CU",
+            "reference": "< 20 CU",
+            "flag": "high"
+          },
+          {
+            "test": "Anti-Jo-1 / anti-SRP",
+            "patient": "Negative / negative",
+            "reference": "Negative",
+            "flag": "normal"
+          },
+          {
+            "test": "LDL cholesterol (on statin)",
+            "patient": "62 mg/dL",
+            "reference": "Goal < 55 mg/dL",
+            "flag": "high"
+          }
+        ],
+        "figures": [
+          {
+            "id": "m5_fig1",
+            "label": "Figure 1",
+            "caption": "Serum creatine kinase in the patient after statin discontinuation, compared with the typical course of toxic (non-immune) statin myopathy. Vertical lines mark statin withdrawal and the start of immunotherapy.",
+            "src": "./figures/m5_fig1.png"
+          },
+          {
+            "id": "m5_fig2",
+            "label": "Figure 2",
+            "caption": "The patient's LDL cholesterol under successive lipid-lowering regimens. The dashed line marks his secondary-prevention goal.",
+            "src": "./figures/m5_fig2.png"
+          }
+        ]
+      },
+      "passageSynthesis": "Inhibiting HMG-CoA reductase lowered this patient's LDL through SREBP-2 and LDL receptors, but it also up-regulated HMGCR protein, the very self antigen he could present on HLA-DRB1*11:01. The resulting anti-HMGCR IgG fixed complement on muscle membranes, and MAC pores admitted Ca2+, which activated calpains, overloaded mitochondria and killed the fibers. Macrophages cleared the debris and satellite cells tried to rebuild. Because the immune response was self-sustaining, CK kept rising after the statin was stopped and fell only with IVIG and prednisone. Weak striated pharyngeal muscle explains the dysphagia and aspiration risk. Lipid management then turned to absorption (ezetimibe at NPC1L1) and receptor recycling (PCSK9 blockade), reaching goal without a statin.",
+      "summaryPearls": [
+        "Cholesterol absorption: micelles -> NPC1L1 (ezetimibe) -> ACAT2 -> MTP/apoB-48 -> chylomicrons.",
+        "SREBP-2 senses low cholesterol and raises LDLR, HMGCR and PCSK9 expression.",
+        "Statin = less synthesis; ezetimibe = less absorption; PCSK9 antibody = more receptor recycling.",
+        "Classical complement: C1q -> C4b2a -> C3b -> C5b-9 (MAC); CD55 and CD59 protect self cells.",
+        "Myopathy that persists after stopping a statin = think anti-HMGCR IMNM.",
+        "IMNM biopsy: necrosis, macrophages, few lymphocytes, sarcolemmal MAC.",
+        "Ca2+ influx -> calpains, mitochondrial overload -> necrosis; satellite cells (Pax7) regenerate.",
+        "Upper esophagus and pharynx are skeletal muscle: myositis causes oropharyngeal dysphagia."
+      ],
+      "questions": [
+        {
+          "id": "m5_q1",
+          "moduleId": 5,
+          "number": 1,
+          "stem": "The data in Figure 1 most strongly support which interpretation?",
+          "choices": {
+            "A": "Rhabdomyolysis from a drug interaction that raised atorvastatin levels",
+            "B": "Statin-associated myalgia, a common, self-limited symptom without muscle necrosis",
+            "C": "An autoimmune necrotizing myopathy that continued independently of ongoing statin exposure",
+            "D": "Hypothyroid myopathy unmasked by statin therapy"
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Interaction-driven toxicity (e.g., with CYP3A4 inhibitors) resolves once the drug is removed, following the reference curve. The patient's CK kept RISING for two months off the statin.",
+            "B": "Statin myalgia has normal or minimally elevated CK, no objective weakness and resolves within weeks; a CK near 10,000 with weakness and dysphagia is a true myopathy.",
+            "C": "Toxic statin myopathy normalizes within weeks to two months of stopping the drug (dashed curve). Persistent or worsening CK after withdrawal, with a fall only after immunotherapy, shows a self-sustaining immune process driven by anti-HMGCR autoimmunity.",
+            "D": "TSH is normal (Table 1), excluding hypothyroidism, which is a known risk factor for statin myopathy but not the cause here."
+          },
+          "clinicalImplication": "Ask about the time course after stopping the statin: continued weakness or high CK beyond 6 to 8 weeks should prompt anti-HMGCR testing and referral, because untreated IMNM causes permanent fiber loss and fatty replacement.",
+          "clinicalPearl": "Anti-HMGCR antibodies are rare in statin users without myopathy, so a positive test in this context is highly specific.",
+          "teachingTableIds": [
+            "m5_t1"
+          ]
+        },
+        {
+          "id": "m5_q2",
+          "moduleId": 5,
+          "number": 2,
+          "stem": "Which mechanism best explains how statin exposure could break tolerance to HMG-CoA reductase in this patient?",
+          "choices": {
+            "A": "Statin inhibition triggers SREBP-2-mediated up-regulation of HMGCR, increasing self antigen that is presented on HLA-DRB1*11:01 to helper T cells, which drive class-switched IgG production.",
+            "B": "Statins cross-react with a bacterial protein, so antibodies against the microbe also bind HMGCR.",
+            "C": "The statin binds albumin to form a hapten-carrier complex that triggers IgE production.",
+            "D": "HMGCR directly activates B cells without T-cell help, producing an IgM-only response."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Lower intracellular cholesterol activates SREBP-2, which up-regulates the HMGCR gene, especially in regenerating muscle fibers. More antigen, plus an HLA class II allele that binds HMGCR peptides well, lets CD4+ T cells help B cells undergo class switching and affinity maturation, producing high-titer IgG.",
+            "B": "Molecular mimicry (e.g., rheumatic fever, with M protein and cardiac myosin) is a valid general mechanism but is not the proposed basis of anti-HMGCR disease, which tracks statin exposure and HLA type.",
+            "C": "A hapten-IgE mechanism produces immediate allergic reactions (penicillin anaphylaxis), not an IgG-mediated myopathy.",
+            "D": "T-independent antigens are usually repetitive polysaccharides that produce mainly IgM. The IgG class and HLA class II association point to T-cell help."
+          },
+          "clinicalImplication": "Statin-naive patients, often young, can also develop anti-HMGCR myopathy, possibly from dietary exposure to natural statins (e.g., in red yeast rice or mushrooms). Ask about supplements.",
+          "clinicalPearl": "Statin re-exposure after recovery risks relapse, so statins are generally avoided for life in these patients; this makes the lipid strategy in Figure 2 essential.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m5_q3",
+          "moduleId": 5,
+          "number": 3,
+          "stem": "The biopsy findings most directly indicate which effector mechanism of muscle injury?",
+          "choices": {
+            "A": "MHC class I-restricted CD8+ T cells invading non-necrotic fibers",
+            "B": "Complement-mediated injury of perimysial capillaries causing perifascicular atrophy",
+            "C": "Protein aggregation with rimmed vacuoles in degenerating fibers",
+            "D": "IgG autoantibody fixing complement on the sarcolemma, with macrophages clearing necrotic fibers"
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "This describes polymyositis (endomysial CD8+ T cells); the passage reports SPARSE lymphocytes.",
+            "B": "Perifascicular atrophy from capillary C5b-9 deposition is the pattern of dermatomyositis, usually with a rash; here C5b-9 is on muscle fiber membranes, not vessels.",
+            "C": "Rimmed vacuoles and protein aggregates are the hallmark of inclusion body myositis, which typically has only a modest CK rise and resists immunotherapy.",
+            "D": "In IMNM, autoantibody on the sarcolemma activates the classical complement pathway; C5b-9 on NON-necrotic fibers shows that complement attack precedes necrosis. Macrophages (not lymphocytes) then remove the necrotic fibers."
+          },
+          "clinicalImplication": "Pathology-first classification guides treatment: IMNM and dermatomyositis respond to immunotherapy (including IVIG), whereas inclusion body myositis does not respond to steroids.",
+          "clinicalPearl": "Anti-SRP myopathy looks similar on biopsy but is more severe, often with cardiac involvement, and is not linked to statins.",
+          "teachingTableIds": [
+            "m5_t2"
+          ]
+        },
+        {
+          "id": "m5_q4",
+          "moduleId": 5,
+          "number": 4,
+          "stem": "Intravenous immunoglobulin (IVIG) is particularly effective in this disease because it:",
+          "choices": {
+            "A": "depletes CD8+ cytotoxic T cells from muscle tissue.",
+            "B": "lowers pathogenic IgG by saturating FcRn and neutralizes or inhibits complement activation and Fc receptor signaling.",
+            "C": "blocks IL-6 receptor signaling on hepatocytes.",
+            "D": "induces antigen-specific tolerance by deleting HMGCR-reactive B cells in the bone marrow."
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "IVIG does not deplete T cells, and T cells are not the main effectors in IMNM.",
+            "B": "High-dose pooled IgG saturates FcRn, speeding catabolism of the patient's own IgG (including anti-HMGCR), scavenges activated C3b and C4b to limit MAC formation, and engages inhibitory Fc-gamma RIIB. These target the antibody and complement arms that drive IMNM.",
+            "C": "IL-6 receptor blockade is tocilizumab's mechanism, not IVIG's.",
+            "D": "IVIG is not antigen-specific and does not delete particular B-cell clones."
+          },
+          "clinicalImplication": "IVIG alone can induce remission in anti-HMGCR myopathy, sparing high-dose steroids in patients with diabetes or osteoporosis. Monitor for thrombosis, renal injury (with sucrose-containing products) and aseptic meningitis.",
+          "clinicalPearl": "Patients with selective IgA deficiency may form anti-IgA antibodies and react to IVIG; IgA-depleted products are used for them.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m5_q5",
+          "moduleId": 5,
+          "number": 5,
+          "stem": "Which mechanism explains how atorvastatin had lowered this patient's LDL cholesterol?",
+          "choices": {
+            "A": "It blocked intestinal cholesterol uptake through NPC1L1.",
+            "B": "It bound bile acids in the gut, interrupting enterohepatic circulation.",
+            "C": "It prevented PCSK9 from targeting LDL receptors for lysosomal degradation.",
+            "D": "It inhibited hepatic HMG-CoA reductase, activating SREBP-2 to increase LDL receptor expression and LDL clearance."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "This is ezetimibe's mechanism.",
+            "B": "This is the mechanism of bile acid sequestrants (cholestyramine, colesevelam).",
+            "C": "This is the mechanism of PCSK9 inhibitors (evolocumab, alirocumab, inclisiran).",
+            "D": "Blocking the rate-limiting step of cholesterol synthesis (HMG-CoA -> mevalonate) lowers hepatocyte cholesterol. SREBP-2 is then released from the ER via SCAP, travels to the nucleus, and up-regulates LDL receptor genes, so the liver pulls more LDL from the plasma. LDL rose from 62 to 168 mg/dL when the statin was stopped (Figure 2)."
+          },
+          "clinicalImplication": "Statins also deplete downstream mevalonate products (coenzyme Q10, isoprenoids for protein prenylation), one proposed mechanism of TOXIC statin myopathy, distinct from the autoimmune form.",
+          "clinicalPearl": "Toxic myopathy risk rises with high doses, CYP3A4 inhibitors (clarithromycin, azoles, grapefruit), hypothyroidism, and SLCO1B1 variants that reduce hepatic statin uptake.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m5_q6",
+          "moduleId": 5,
+          "number": 6,
+          "stem": "Ezetimibe reduced the patient's LDL cholesterol by about 20 percent (Figure 2) by:",
+          "choices": {
+            "A": "inhibiting pancreatic lipase, reducing triglyceride digestion.",
+            "B": "inhibiting microsomal triglyceride transfer protein, preventing chylomicron assembly.",
+            "C": "blocking NPC1L1-mediated uptake of dietary and biliary cholesterol at the brush border.",
+            "D": "blocking the apical sodium-dependent bile acid transporter in the terminal ileum."
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "This is orlistat, a weight-loss drug causing steatorrhea and loss of fat-soluble vitamins.",
+            "B": "MTP inhibition (lomitapide) blocks apoB lipidation and is reserved for homozygous familial hypercholesterolemia because it causes hepatic steatosis.",
+            "C": "Ezetimibe binds NPC1L1, reducing cholesterol absorption by about 50 percent. Less chylomicron cholesterol reaches the liver, so hepatocytes up-regulate LDL receptors (and, in compensation, synthesis). This lowers LDL 15 to 25 percent, matching 168 to 134 mg/dL.",
+            "D": "ASBT inhibitors (odevixibat) treat cholestatic pruritus; they act on bile acid, not cholesterol, uptake."
+          },
+          "clinicalImplication": "Because ezetimibe triggers compensatory synthesis, it works best combined with drugs that block synthesis or raise receptor numbers; that is why a statin-free plan here needed a PCSK9 inhibitor to reach goal.",
+          "clinicalPearl": "Sitosterolemia (ABCG5/G8 loss) causes accumulation of plant sterols and premature atherosclerosis; ezetimibe is the treatment of choice because it blocks plant sterol uptake.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m5_q7",
+          "moduleId": 5,
+          "number": 7,
+          "stem": "Which mechanism best explains the additional LDL reduction when a PCSK9-blocking antibody was added (Figure 2)?",
+          "choices": {
+            "A": "It prevents PCSK9 from binding LDL receptors, so more receptors recycle to the hepatocyte surface instead of being degraded in lysosomes.",
+            "B": "It increases hepatic secretion of VLDL, which is then converted to LDL.",
+            "C": "It inhibits cholesteryl ester transfer protein, raising HDL.",
+            "D": "It activates lipoprotein lipase to hydrolyze LDL in the plasma."
+          },
+          "correctAnswer": "A",
+          "rationales": {
+            "A": "Normally PCSK9 binds the LDL receptor at the cell surface and, after endocytosis, diverts it to lysosomes. Blocking PCSK9 lets each receptor recycle many times, sharply increasing LDL clearance. LDL fell from 134 to 47 mg/dL, below the 55 mg/dL goal, without any statin.",
+            "B": "More VLDL secretion would RAISE LDL, not lower it.",
+            "C": "CETP inhibitors raise HDL but have not reduced cardiovascular events meaningfully, and they are not PCSK9 antibodies.",
+            "D": "Lipoprotein lipase acts on triglyceride-rich particles (chylomicrons, VLDL), not on LDL."
+          },
+          "clinicalImplication": "PCSK9 inhibitors lower LDL by about 60 percent and reduce cardiovascular events; they do not cause myopathy, making them ideal after statin-associated autoimmunity. Gain-of-function PCSK9 mutations cause familial hypercholesterolemia.",
+          "clinicalPearl": "Loss-of-function PCSK9 variants in healthy people produce lifelong low LDL and markedly reduced coronary disease; this natural experiment validated the drug target.",
+          "teachingTableIds": [
+            "m5_t3"
+          ]
+        },
+        {
+          "id": "m5_q8",
+          "moduleId": 5,
+          "number": 8,
+          "stem": "The patient's difficulty swallowing is best explained by:",
+          "choices": {
+            "A": "achalasia from loss of inhibitory neurons in the myenteric plexus.",
+            "B": "weakness of the striated pharyngeal and upper esophageal muscles, impairing bolus propulsion and airway protection.",
+            "C": "a peptic stricture of the distal esophagus.",
+            "D": "fibrosis of the smooth muscle of the lower esophagus."
+          },
+          "correctAnswer": "B",
+          "rationales": {
+            "A": "Achalasia affects SMOOTH muscle and the lower esophageal sphincter, causing dysphagia to both solids and liquids with a 'bird's beak' on imaging; it is not a myopathy.",
+            "B": "The pharyngeal constrictors, cricopharyngeus and upper third of the esophagus are SKELETAL muscle and are targeted by inflammatory myopathies. Weak propulsion leaves residue in the pharynx (impaired clearance), raising aspiration risk.",
+            "C": "Peptic strictures cause progressive solid-food dysphagia at the distal esophagus, typically with reflux history, and do not fit a muscle disease.",
+            "D": "Smooth muscle fibrosis of the lower two-thirds of the esophagus is typical of systemic sclerosis, with reflux and low LES pressure."
+          },
+          "clinicalImplication": "Dysphagia in myositis predicts aspiration pneumonia, a major cause of death. Patients need speech-language pathology evaluation, diet modification and sometimes temporary tube feeding; IVIG is especially useful for dysphagia.",
+          "clinicalPearl": "Remember the esophagus is a muscle transition zone: upper third skeletal, middle third mixed, lower third smooth. Myopathies affect the top; scleroderma and achalasia affect the bottom.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m5_q9",
+          "moduleId": 5,
+          "number": 9,
+          "stem": "The basophilic regenerating fibers with central nuclei seen on biopsy most likely arose from:",
+          "choices": {
+            "A": "dedifferentiation of mature myonuclei within the necrotic fiber.",
+            "B": "circulating bone marrow-derived hematopoietic stem cells.",
+            "C": "Pax7-positive satellite cells located between the sarcolemma and basal lamina.",
+            "D": "endomysial fibroblasts that transdifferentiate into myocytes."
+          },
+          "correctAnswer": "C",
+          "rationales": {
+            "A": "Myonuclei in mature fibers are post-mitotic and do not re-enter the cell cycle to rebuild fibers.",
+            "B": "Bone marrow cells contribute negligibly to muscle regeneration in humans.",
+            "C": "Quiescent satellite cells activate after injury, proliferate (MyoD, Myf5), differentiate (myogenin) and fuse into myotubes inside the preserved basal lamina 'scaffold.' New fibers are basophilic (abundant RNA for protein synthesis), have central nuclei and express developmental myosin.",
+            "D": "Fibroblasts lay down collagen and promote fibrosis when regeneration fails; they do not become muscle."
+          },
+          "clinicalImplication": "Regeneration depends on an intact basal lamina and a preserved satellite cell pool. Prolonged untreated necrosis exhausts regeneration and leads to irreversible fibrofatty replacement, so treatment should start early.",
+          "clinicalPearl": "Cardiac myocytes lack an effective satellite cell equivalent, which is why myocardial infarction heals with a scar rather than new muscle.",
+          "teachingTableIds": []
+        },
+        {
+          "id": "m5_q10",
+          "moduleId": 5,
+          "number": 10,
+          "stem": "Formation of the C5b-9 complex on the sarcolemma leads to fiber necrosis primarily because:",
+          "choices": {
+            "A": "excess ATP generation causes uncontrolled cross-bridge cycling.",
+            "B": "membrane pores reduce cytosolic Ca2+, preventing contraction.",
+            "C": "the membrane hyperpolarizes, blocking action potential propagation.",
+            "D": "transmembrane pores allow Ca2+ influx that activates calpains and phospholipases and overloads mitochondria."
+          },
+          "correctAnswer": "D",
+          "rationales": {
+            "A": "Injured fibers have LESS ATP, not more; mitochondrial Ca2+ overload disrupts oxidative phosphorylation.",
+            "B": "Extracellular Ca2+ (about 1 mM) is roughly 10,000 times cytosolic Ca2+ (about 100 nM), so a pore RAISES cytosolic Ca2+.",
+            "C": "Non-selective pores DEPOLARIZE the membrane by allowing Na+ entry and K+ loss; they do not hyperpolarize it.",
+            "D": "MAC pores breach the sarcolemma. Ca2+ rushes down its gradient, triggering segmental hypercontraction, calpain proteolysis of the cytoskeleton and sarcomeres, phospholipase membrane damage, and mitochondrial permeability transition with ATP collapse, culminating in necrosis and CK release."
+          },
+          "clinicalImplication": "The same Ca2+-overload pathway underlies necrosis in Duchenne dystrophy (membrane tears), malignant hyperthermia (RyR1 leak) and ischemia-reperfusion injury; complement inhibitors (C5 blockers such as eculizumab) are being studied in IMNM.",
+          "clinicalPearl": "Hypercontracted segments appear as 'contraction bands' or hypercontracted fibers on biopsy, an early sign of Ca2+-mediated necrosis.",
+          "teachingTableIds": []
+        }
+      ]
+    }
+  ],
+  "teachingTables": [
+    {
+      "title": "Hypersensitivity Reactions",
+      "headers": [
+        "Type",
+        "Effector",
+        "Mechanism",
+        "Examples"
+      ],
+      "rows": [
+        [
+          "I",
+          "IgE, mast cells",
+          "Immediate degranulation, histamine",
+          "Anaphylaxis, asthma"
+        ],
+        [
+          "II",
+          "IgG/IgM to cell-surface antigen",
+          "Opsonization, complement, receptor block or stimulation",
+          "Myasthenia gravis, Graves, Goodpasture"
+        ],
+        [
+          "III",
+          "Immune complexes",
+          "Complement activation in vessels",
+          "SLE, post-strep GN, dermatomyositis*"
+        ],
+        [
+          "IV",
+          "T cells (CD4+ Th1, CD8+ CTL)",
+          "Cytokines, macrophages, perforin/granzyme",
+          "Polymyositis, celiac disease, type 1 DM"
+        ]
+      ],
+      "footnote": "*Dermatomyositis is a complement-mediated microangiopathy; it behaves like a humoral, vessel-targeted process rather than a classic immune-complex disease.",
+      "id": "m1_t1",
+      "module": 1,
+      "relatedQuestion": 4
+    },
+    {
+      "title": "Localizing Weakness",
+      "headers": [
+        "Feature",
+        "Myopathy (polymyositis)",
+        "NMJ (myasthenia gravis)",
+        "Peripheral neuropathy"
+      ],
+      "rows": [
+        [
+          "Distribution",
+          "Symmetric, proximal",
+          "Ocular, bulbar, proximal; fatigable",
+          "Distal, length-dependent"
+        ],
+        [
+          "Sensation",
+          "Normal",
+          "Normal",
+          "Reduced"
+        ],
+        [
+          "Reflexes",
+          "Normal (late reduction)",
+          "Normal",
+          "Reduced or absent"
+        ],
+        [
+          "Serum CK",
+          "Elevated",
+          "Normal",
+          "Normal"
+        ],
+        [
+          "Electrodiagnostics",
+          "Myopathic EMG units; fibrillations",
+          "Decrement on 2-3 Hz stimulation",
+          "Slowed conduction or low amplitudes"
+        ],
+        [
+          "Key antibody",
+          "Anti-Jo-1 (antisynthetase)",
+          "Anti-AChR, anti-MuSK",
+          "Anti-GM1 (some)"
+        ]
+      ],
+      "footnote": null,
+      "id": "m1_t2",
+      "module": 1,
+      "relatedQuestion": 6
+    },
+    {
+      "title": "Biologics in Inflammatory Bowel Disease",
+      "headers": [
+        "Drug",
+        "Target",
+        "Key risk / pearl"
+      ],
+      "rows": [
+        [
+          "Infliximab, adalimumab",
+          "TNF-alpha",
+          "TB and hepatitis B reactivation; anti-drug antibodies"
+        ],
+        [
+          "Ustekinumab",
+          "p40 subunit of IL-12 and IL-23",
+          "Blocks both Th1 and Th17 differentiation"
+        ],
+        [
+          "Vedolizumab",
+          "alpha4-beta7 integrin",
+          "Gut-selective; low systemic infection risk"
+        ],
+        [
+          "Natalizumab",
+          "alpha4 integrin (gut and brain)",
+          "Progressive multifocal leukoencephalopathy (JC virus)"
+        ]
+      ],
+      "footnote": null,
+      "id": "m2_t1",
+      "module": 2,
+      "relatedQuestion": 4
+    },
+    {
+      "title": "Crohn Disease vs. Ulcerative Colitis",
+      "headers": [
+        "Feature",
+        "Crohn disease",
+        "Ulcerative colitis"
+      ],
+      "rows": [
+        [
+          "Distribution",
+          "Mouth to anus; terminal ileum most often; skip lesions",
+          "Rectum, extending continuously proximally"
+        ],
+        [
+          "Depth",
+          "Transmural: fistulas, strictures, creeping fat",
+          "Mucosal and submucosal: crypt abscesses, pseudopolyps"
+        ],
+        [
+          "Granulomas",
+          "Noncaseating, about 35 percent",
+          "Absent"
+        ],
+        [
+          "Immune bias",
+          "Th1 / Th17 (IFN-gamma, IL-17); NOD2",
+          "Atypical Th2 (IL-13)"
+        ],
+        [
+          "Absorption sequelae",
+          "B12, bile acid, fat-soluble vitamins; oxalate stones",
+          "Usually none"
+        ],
+        [
+          "Smoking",
+          "Worsens",
+          "Protective"
+        ]
+      ],
+      "footnote": null,
+      "id": "m2_t2",
+      "module": 2,
+      "relatedQuestion": 5
+    },
+    {
+      "title": "Metabolic and Primary Myopathies",
+      "headers": [
+        "Disorder",
+        "Defect / inheritance",
+        "Trigger and hallmark"
+      ],
+      "rows": [
+        [
+          "McArdle (GSD V)",
+          "Myophosphorylase (PYGM); AR",
+          "Brief intense exercise; flat lactate, high NH3; second wind"
+        ],
+        [
+          "Tarui (GSD VII)",
+          "Muscle phosphofructokinase; AR",
+          "Like McArdle plus hemolysis; no second wind"
+        ],
+        [
+          "CPT II deficiency",
+          "Fatty acid transport into mitochondria; AR",
+          "Prolonged exercise, fasting, cold; normal lactate test"
+        ],
+        [
+          "Mitochondrial myopathy",
+          "mtDNA; maternal",
+          "Ragged red fibers; lactic acidosis at rest"
+        ],
+        [
+          "Duchenne / Becker",
+          "Dystrophin; X-linked (frameshift vs in-frame)",
+          "Gowers sign, calf pseudohypertrophy, cardiomyopathy"
+        ],
+        [
+          "Myotonic dystrophy 1",
+          "DMPK CTG repeat; AD with anticipation",
+          "Myotonia, cataracts, frontal balding, arrhythmia"
+        ]
+      ],
+      "footnote": null,
+      "id": "m2_t3",
+      "module": 2,
+      "relatedQuestion": 10
+    },
+    {
+      "title": "Repeat-Expansion Disorders",
+      "headers": [
+        "Disease",
+        "Repeat / gene / location",
+        "Mechanism and inheritance"
+      ],
+      "rows": [
+        [
+          "Myotonic dystrophy 1",
+          "CTG / DMPK / 3' UTR",
+          "Toxic RNA (MBNL1 sequestration); AD; maternal congenital form"
+        ],
+        [
+          "Myotonic dystrophy 2",
+          "CCTG / CNBP / intron",
+          "Toxic RNA; AD; proximal weakness; minimal anticipation"
+        ],
+        [
+          "Huntington disease",
+          "CAG / HTT / coding",
+          "Toxic polyglutamine protein; AD; paternal anticipation"
+        ],
+        [
+          "Fragile X syndrome",
+          "CGG / FMR1 / 5' UTR",
+          "Methylation silencing; X-linked; maternal expansion"
+        ],
+        [
+          "Friedreich ataxia",
+          "GAA / FXN / intron",
+          "Loss of frataxin; autosomal recessive"
+        ]
+      ],
+      "footnote": null,
+      "id": "m3_t1",
+      "module": 3,
+      "relatedQuestion": 2
+    },
+    {
+      "title": "Interpreting Hydrogen Breath Tests",
+      "headers": [
+        "Pattern",
+        "Substrate",
+        "Interpretation"
+      ],
+      "rows": [
+        [
+          "Early rise (under 90 min), at least 20 ppm",
+          "Glucose or lactulose",
+          "Small intestinal bacterial overgrowth"
+        ],
+        [
+          "Late rise (over 90 min), at least 20 ppm",
+          "Lactose, fructose",
+          "Carbohydrate malabsorption reaching colon"
+        ],
+        [
+          "Flat hydrogen, high methane",
+          "Any",
+          "Methanogen overgrowth; constipation-predominant"
+        ],
+        [
+          "Flat curve, symptoms present",
+          "Any",
+          "Non-producer or recent antibiotics; false negative"
+        ]
+      ],
+      "footnote": null,
+      "id": "m3_t2",
+      "module": 3,
+      "relatedQuestion": 4
+    },
+    {
+      "title": "Immunoglobulin Classes",
+      "headers": [
+        "Class",
+        "Structure",
+        "Half-life",
+        "Key functions"
+      ],
+      "rows": [
+        [
+          "IgG",
+          "Monomer",
+          "~21 days (FcRn)",
+          "Opsonization, classical complement, placental transfer, neutralization"
+        ],
+        [
+          "IgA",
+          "Monomer (serum), dimer + J chain + secretory component",
+          "~6 days",
+          "Mucosal neutralization without inflammation"
+        ],
+        [
+          "IgM",
+          "Pentamer + J chain",
+          "~5 days",
+          "First response; strongest complement activator; B-cell receptor"
+        ],
+        [
+          "IgE",
+          "Monomer",
+          "~2 days (free)",
+          "Mast cell / basophil arming; parasites and allergy"
+        ],
+        [
+          "IgD",
+          "Monomer",
+          "~3 days",
+          "Naive B-cell receptor"
+        ]
+      ],
+      "footnote": null,
+      "id": "m3_t3",
+      "module": 3,
+      "relatedQuestion": 7
+    },
+    {
+      "title": "Autoimmune Thyroid Disease",
+      "headers": [
+        "Feature",
+        "Graves disease",
+        "Hashimoto thyroiditis"
+      ],
+      "rows": [
+        [
+          "Key antibody",
+          "TSH-receptor stimulating IgG (TRAb)",
+          "Anti-TPO, anti-thyroglobulin"
+        ],
+        [
+          "Effector mechanism",
+          "Type II, receptor STIMULATION",
+          "Type IV (CD8+ T cells) plus antibody"
+        ],
+        [
+          "Thyroid function",
+          "Hyperthyroid (TSH low)",
+          "Hypothyroid (TSH high)"
+        ],
+        [
+          "Gland",
+          "Diffuse goiter, high radioiodine uptake",
+          "Firm goiter, later atrophy; lymphoid follicles"
+        ],
+        [
+          "Unique features",
+          "Orbitopathy, pretibial myxedema",
+          "Risk of thyroid lymphoma"
+        ]
+      ],
+      "footnote": null,
+      "id": "m4_t1",
+      "module": 4,
+      "relatedQuestion": 1
+    },
+    {
+      "title": "Approach to Hypokalemia",
+      "headers": [
+        "Category",
+        "Urine K+ / creatinine",
+        "Examples and acid-base clues"
+      ],
+      "rows": [
+        [
+          "Transcellular shift",
+          "Low (< 2.5 mEq/mmol)",
+          "Periodic paralysis, insulin, beta2 agonists; normal pH"
+        ],
+        [
+          "GI loss (lower)",
+          "Low",
+          "Diarrhea, laxatives; metabolic ACIDOSIS"
+        ],
+        [
+          "GI loss (upper)",
+          "Often high (bicarbonaturia)",
+          "Vomiting; metabolic ALKALOSIS"
+        ],
+        [
+          "Renal loss",
+          "High (> 2.5)",
+          "Diuretics, hyperaldosteronism, RTA, low Mg2+"
+        ]
+      ],
+      "footnote": null,
+      "id": "m4_t2",
+      "module": 4,
+      "relatedQuestion": 3
+    },
+    {
+      "title": "Periodic Paralyses and Related Channelopathies",
+      "headers": [
+        "Disorder",
+        "Gene / channel",
+        "Key features"
+      ],
+      "rows": [
+        [
+          "Thyrotoxic periodic paralysis",
+          "KCNJ18 (Kir2.6) susceptibility",
+          "Young East Asian men; low K+; cured by euthyroidism"
+        ],
+        [
+          "Familial hypokalemic PP",
+          "CACNA1S, SCN4A; AD",
+          "Teen onset; gating pore leak; acetazolamide"
+        ],
+        [
+          "Hyperkalemic PP",
+          "SCN4A gain-of-function; AD",
+          "Brief attacks with high K+, fasting, rest after exercise"
+        ],
+        [
+          "Andersen-Tawil syndrome",
+          "KCNJ2 (Kir2.1); AD",
+          "Paralysis + long QT/arrhythmia + dysmorphism"
+        ],
+        [
+          "Myotonia congenita",
+          "CLCN1",
+          "Myotonia with warm-up; no paralysis episodes"
+        ]
+      ],
+      "footnote": null,
+      "id": "m4_t3",
+      "module": 4,
+      "relatedQuestion": 10
+    },
+    {
+      "title": "Toxic vs. Autoimmune Statin Myopathy",
+      "headers": [
+        "Feature",
+        "Toxic statin myopathy / myalgia",
+        "Anti-HMGCR IMNM"
+      ],
+      "rows": [
+        [
+          "Frequency",
+          "Myalgia common; myopathy rare",
+          "Very rare (about 2-3 per 100,000 users)"
+        ],
+        [
+          "CK",
+          "Normal to moderately high",
+          "Very high (often > 5,000 U/L)"
+        ],
+        [
+          "After stopping statin",
+          "Resolves in weeks",
+          "Persists or progresses"
+        ],
+        [
+          "Antibody / biopsy",
+          "None / minimal changes",
+          "Anti-HMGCR / necrosis, MAC, macrophages"
+        ],
+        [
+          "Treatment",
+          "Stop or switch drug",
+          "Immunotherapy (IVIG, steroids, rituximab)"
+        ]
+      ],
+      "footnote": null,
+      "id": "m5_t1",
+      "module": 5,
+      "relatedQuestion": 1
+    },
+    {
+      "title": "Idiopathic Inflammatory Myopathies",
+      "headers": [
+        "Type",
+        "Key antibody",
+        "Pathology",
+        "Clinical clues"
+      ],
+      "rows": [
+        [
+          "Dermatomyositis",
+          "Mi-2, TIF1-gamma, NXP2, MDA5",
+          "Perifascicular atrophy; capillary C5b-9",
+          "Rash, cancer link (TIF1-gamma)"
+        ],
+        [
+          "Antisynthetase",
+          "Jo-1, PL-7, PL-12",
+          "Perifascicular necrosis",
+          "Interstitial lung disease, mechanic's hands"
+        ],
+        [
+          "IMNM",
+          "HMGCR, SRP",
+          "Necrosis, macrophages, sarcolemmal MAC",
+          "Very high CK; statins (HMGCR)"
+        ],
+        [
+          "Inclusion body",
+          "cN1A (some)",
+          "Rimmed vacuoles, CD8+ T cells,",
+          "Age > 50; finger flexors,"
+        ],
+        [
+          "myositis",
+          "",
+          "aggregates",
+          "quadriceps; steroid-resistant"
+        ],
+        [
+          "Polymyositis (rare)",
+          "None specific",
+          "Endomysial CD8+ T cells, MHC I",
+          "Diagnosis of exclusion"
+        ]
+      ],
+      "footnote": null,
+      "id": "m5_t2",
+      "module": 5,
+      "relatedQuestion": 3
+    },
+    {
+      "title": "Lipid-Lowering Drugs",
+      "headers": [
+        "Drug",
+        "Mechanism",
+        "LDL effect",
+        "Key adverse effect"
+      ],
+      "rows": [
+        [
+          "Statins",
+          "HMG-CoA reductase inhibition",
+          "-30 to -55%",
+          "Myalgia, myopathy, rare IMNM"
+        ],
+        [
+          "Ezetimibe",
+          "NPC1L1 blockade",
+          "-15 to -25%",
+          "Generally well tolerated"
+        ],
+        [
+          "PCSK9 antibodies",
+          "Prevent LDLR degradation",
+          "-50 to -60%",
+          "Injection-site reactions"
+        ],
+        [
+          "Bile acid sequestrants",
+          "Bind bile acids in gut",
+          "-15 to -25%",
+          "GI upset; raise triglycerides; bind drugs"
+        ],
+        [
+          "Bempedoic acid",
+          "ATP-citrate lyase (liver-activated)",
+          "-15 to -25%",
+          "Hyperuricemia; little muscle exposure"
+        ]
+      ],
+      "footnote": null,
+      "id": "m5_t3",
+      "module": 5,
+      "relatedQuestion": 7
+    }
+  ]
+}
