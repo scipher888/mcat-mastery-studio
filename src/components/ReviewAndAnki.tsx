@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import {
   AlertTriangle,
+  ArrowLeftRight,
   ArrowRight,
   BookMarked,
   CheckCircle2,
@@ -22,6 +23,7 @@ interface Props {
   onRateCard: (cardId: string, rating: 'again' | 'hard' | 'good' | 'easy') => void;
   onJumpToModule: (moduleId: number) => void;
   onResetProgress: () => void;
+  onOpenSync: () => void;
 }
 
 function escapeAnkiField(text: string): string {
@@ -47,6 +49,7 @@ export const ReviewAndAnki: React.FC<Props> = ({
   onRateCard,
   onJumpToModule,
   onResetProgress,
+  onOpenSync,
 }) => {
   const [subTab, setSubTab] = useState<'flashcards' | 'weaklinks' | 'tables'>('flashcards');
   const [systemFilter, setSystemFilter] = useState<'All' | 'Gut' | 'Immune' | 'Muscle' | 'Weak'>('All');
@@ -198,6 +201,12 @@ export const ReviewAndAnki: React.FC<Props> = ({
         </div>
 
         <div className="flex flex-wrap gap-2">
+          <button
+            onClick={onOpenSync}
+            className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#EEF3F7] hover:bg-[#E1EBF2] border border-[#2D5B88]/25 text-[#13293D] text-xs font-semibold cursor-pointer"
+          >
+            <ArrowLeftRight className="w-4 h-4 text-[#2D5B88]" /> Export / Import Progress
+          </button>
           <button
             onClick={exportMasterAnki}
             className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-[#13293D] hover:bg-[#1D3E5C] text-white text-xs font-semibold cursor-pointer shadow-xs"

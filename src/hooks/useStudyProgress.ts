@@ -170,6 +170,50 @@ export function useStudyProgress() {
     }
   }, []);
 
+  const importProgress = useCallback((rawInput: string): { ok: boolean; message: string } => {
+    try {
+      let jsonStr = rawInput.trim();
+      if (!jsonStr) {
+        return { ok: false, message: 'Paste a sync code or select a backup file first.' };
+      }
+      // Support either raw JSON or compact MCAT-SYNC:<base64> code
+      if (jsonStr.startsWith('MCAT-SYNC:')) {
+        const b64 = jsonStr.slice('MCAT-SYNC:'.length).trim();
+        jsonStr = decodeURIComponent(escape(atob(b64)));
+      }
+      const parsed = JSON.parse(jsonStr);
+      if (!parsed || typeof parsed !== 'object') {
+        return { ok: false, message: 'Invalid backup format.' };
+      }
+      const data = parsed.state && typeof parsed.state === 'object' ? parsed.state : parsed;
+      const merged: StudyProgressState = {
+        completedBriefSections:
+          data.completedBriefSections && typeof data.completedBriefSections === 'object'
+            ? data.completedBriefSections
+            : {},
+        microCheckAnswers:
+          data.microCheckAnswers && typeof data.microCheckAnswers === 'object' ? data.microCheckAnswers : {},
+        questionAttempts:
+          data.questionAttempts && typeof data.questionAttempts === 'object' ? data.questionAttempts : {},
+        strikethroughs:
+          data.strikethroughs && typeof data.strikethroughs === 'object' ? data.strikethroughs : {},
+        cardSchedules:
+          data.cardSchedules && typeof data.cardSchedules === 'object' ? data.cardSchedules : {},
+        blitzBestScore: typeof data.blitzBestScore === 'number' ? data.blitzBestScore : 0,
+        blitzCompletedCount: typeof data.blitzCompletedCount === 'number' ? data.blitzCompletedCount : 0,
+      };
+      setState(merged);
+      const qCount = Object.keys(merged.questionAttempts).length;
+      const mcCount = Object.keys(merged.microCheckAnswers).length;
+      return {
+        ok: true,
+        message: `Progress restored (${mcCount} micro-checks, ${qCount} passage questions, ${Object.keys(merged.cardSchedules).length} flashcards).`,
+      };
+    } catch {
+      return { ok: false, message: 'Could not read that backup file or sync code. Please double-check and try again.' };
+    }
+  }, []);
+
   return {
     state,
     markBriefSectionDone,
@@ -180,5 +224,6 @@ export function useStudyProgress() {
     rateFlashcard,
     recordBlitzScore,
     resetProgress,
+    importProgress,
   };
 }

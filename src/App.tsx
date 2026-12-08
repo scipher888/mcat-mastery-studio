@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { BookOpen, FileText, FlaskConical, Layers, Shuffle } from 'lucide-react';
+import { ArrowLeftRight, BookOpen, Compass, FileText, FlaskConical, Layers, Shuffle } from 'lucide-react';
 import rawCurriculum from './data/curriculum.json';
 import { AppView, CurriculumData } from './types';
 import { useStudyProgress } from './hooks/useStudyProgress';
@@ -8,6 +8,8 @@ import { MechanismLabs } from './components/labs/MechanismLabs';
 import { PassageLab } from './components/PassageLab';
 import { DifferentialBlitz } from './components/DifferentialBlitz';
 import { ReviewAndAnki } from './components/ReviewAndAnki';
+import { AboutModal } from './components/AboutModal';
+import { SyncModal } from './components/SyncModal';
 
 const curriculum = rawCurriculum as CurriculumData;
 
@@ -15,6 +17,8 @@ export function App() {
   const [view, setView] = useState<AppView>('learn');
   const [activeModuleId, setActiveModuleId] = useState<number>(1);
   const [labInitialTab, setLabInitialTab] = useState<'gut' | 'muscle' | 'immune'>('gut');
+  const [showAbout, setShowAbout] = useState(false);
+  const [showSync, setShowSync] = useState(false);
 
   const {
     state: progress,
@@ -25,6 +29,7 @@ export function App() {
     rateFlashcard,
     recordBlitzScore,
     resetProgress,
+    importProgress,
   } = useStudyProgress();
 
   const totalQsAnswered = Object.keys(progress.questionAttempts).length;
@@ -75,14 +80,14 @@ export function App() {
           </button>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center gap-1 bg-white border border-[#E6E0D4] p-1 rounded-xl shadow-2xs">
+          <nav className="hidden lg:flex items-center gap-1 bg-white border border-[#E6E0D4] p-1 rounded-xl shadow-2xs">
             {navItems.map((item) => {
               const active = view === item.id;
               return (
                 <button
                   key={item.id}
                   onClick={() => setView(item.id)}
-                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                  className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                     active ? 'bg-[#13293D] text-white shadow-2xs' : 'text-[#556575] hover:text-[#13293D]'
                   }`}
                 >
@@ -93,10 +98,29 @@ export function App() {
             })}
           </nav>
 
-          {/* Mastery Progress Pill */}
-          <div className="flex items-center gap-2 shrink-0">
-            <div className="flex items-center gap-2 px-2.5 py-1.5 rounded-xl bg-white border border-[#E6E0D4]">
-              <div className="w-14 sm:w-20 h-1.5 rounded-full bg-[#EFEAE0] overflow-hidden">
+          {/* Top Action Controls: Guide & Learning Science + Sync Progress + Mastery % */}
+          <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              onClick={() => setShowAbout(true)}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white hover:bg-[#FAF6ED] border border-[#E6E0D4] hover:border-[#C48723]/50 text-[#13293D] text-xs font-semibold transition-colors cursor-pointer"
+              title="What's inside & evidence-backed learning science"
+            >
+              <Compass className="w-3.5 h-3.5 text-[#C48723] shrink-0" />
+              <span className="hidden sm:inline">Guide & Science</span>
+              <span className="sm:hidden">Guide</span>
+            </button>
+
+            <button
+              onClick={() => setShowSync(true)}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white hover:bg-[#EEF3F7] border border-[#E6E0D4] hover:border-[#2D5B88]/40 text-[#13293D] text-xs font-semibold transition-colors cursor-pointer"
+              title="Export or import study progress between Laptop & iPhone"
+            >
+              <ArrowLeftRight className="w-3.5 h-3.5 text-[#2D5B88] shrink-0" />
+              <span className="hidden sm:inline">Sync</span>
+            </button>
+
+            <div className="flex items-center gap-1.5 px-2 py-1.5 rounded-xl bg-white border border-[#E6E0D4]">
+              <div className="hidden xl:block w-14 h-1.5 rounded-full bg-[#EFEAE0] overflow-hidden">
                 <div
                   className="h-full bg-[#1C7268] rounded-full transition-all duration-300"
                   style={{ width: `${Math.max(4, overallPct)}%` }}
@@ -108,8 +132,8 @@ export function App() {
         </div>
       </header>
 
-      {/* Main Content Area (Extra bottom padding on mobile for thumb nav bar) */}
-      <main className="flex-1 max-w-7xl w-full mx-auto px-3.5 sm:px-6 py-5 pb-24 md:pb-10">
+      {/* Main Content Area (Extra bottom padding on mobile/tablet for bottom nav bar) */}
+      <main className="flex-1 max-w-7xl w-full mx-auto px-3.5 sm:px-6 py-5 pb-24 lg:pb-10">
         {view === 'learn' && (
           <LearnPath
             modules={curriculum.modules}
@@ -119,6 +143,7 @@ export function App() {
             onAnswerMicroCheck={answerMicroCheck}
             onLaunchPassage={handleJumpToPassage}
             onLaunchLab={handleLaunchLab}
+            onOpenGuide={() => setShowAbout(true)}
           />
         )}
 
@@ -155,12 +180,13 @@ export function App() {
             onRateCard={rateFlashcard}
             onJumpToModule={handleJumpToPassage}
             onResetProgress={resetProgress}
+            onOpenSync={() => setShowSync(true)}
           />
         )}
       </main>
 
-      {/* Mobile Bottom Navigation Bar (iPhone thumb-friendly!) */}
-      <nav className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-[#E6E0D4] pb-safe">
+      {/* Mobile & Tablet Bottom Navigation Bar (iPhone thumb-friendly!) */}
+      <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-[#E6E0D4] pb-safe">
         <div className="grid grid-cols-5 px-1 pt-1.5">
           {navItems.map((item) => {
             const active = view === item.id;
@@ -190,6 +216,24 @@ export function App() {
           })}
         </div>
       </nav>
+
+      {showAbout && (
+        <AboutModal
+          onClose={() => setShowAbout(false)}
+          onNavigate={(v) => {
+            setView(v);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
+        />
+      )}
+
+      {showSync && (
+        <SyncModal
+          progress={progress}
+          onImport={importProgress}
+          onClose={() => setShowSync(false)}
+        />
+      )}
     </div>
   );
 }

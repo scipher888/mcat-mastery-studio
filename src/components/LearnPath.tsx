@@ -23,6 +23,7 @@ interface Props {
   onAnswerMicroCheck: (moduleId: number, sectionId: string, selectedIndex: number, correct: boolean) => void;
   onLaunchPassage: (moduleId: number) => void;
   onLaunchLab: (tab: 'gut' | 'muscle' | 'immune') => void;
+  onOpenGuide: () => void;
 }
 
 const SECTION_META: Record<string, { label: string; labTab: 'gut' | 'muscle' | 'immune'; color: string }> = {
@@ -79,6 +80,7 @@ export const LearnPath: React.FC<Props> = ({
   onAnswerMicroCheck,
   onLaunchPassage,
   onLaunchLab,
+  onOpenGuide,
 }) => {
   const [sectionIdx, setSectionIdx] = useState(0);
   const [activeTerm, setActiveTerm] = useState<string | null>(null);
@@ -113,7 +115,13 @@ export const LearnPath: React.FC<Props> = ({
             </h2>
             <p className="text-xs sm:text-sm text-white/80 leading-relaxed">
               Every module walks the exact same 3-system loop—<strong>Gut Absorption → Immune/Autoimmune → Muscle</strong>.
-              Read each bite-sized concept, tap highlighted terms for instant definitions, pass the 1-question mental-model check, explore the simulator, then tackle the 10-question passage.
+              Read each bite-sized concept, tap highlighted terms for instant definitions, pass the 1-question mental-model check, explore the simulator, then tackle the 10-question passage.{' '}
+              <button
+                onClick={onOpenGuide}
+                className="inline underline decoration-[#F4D08B]/70 underline-offset-2 text-[#F4D08B] hover:text-white font-semibold cursor-pointer"
+              >
+                What&apos;s inside &amp; learning science →
+              </button>
             </p>
           </div>
           <div className="flex flex-wrap gap-2 shrink-0">
